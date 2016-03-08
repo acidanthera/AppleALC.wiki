@@ -20,6 +20,7 @@ Each codec must contain an Info.plist file describing the necessary changes Appl
  - Author — Human readable modification author (optional);
  - Files — All the files possibly needed for injection:
    - Platforms — platform variants (optional):
+     - Id — matching layout-id number;
      - Path — file path in the codec directory;
      - MinKernel — minimal suitable major kernel version (optional, see `uname -r` shell command);
      - MaxKernel — maximum suitable major kernel version (optional).
