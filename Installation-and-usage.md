@@ -3,8 +3,7 @@ The only task you need to accomplish if your codec is [supported](https://github
 
 Follow an easy-to-use [guide](https://github.com/vit9696/AppleALC/wiki/Adding-codec-support) to add your codec support if it is not here yet. Please share your successful results afterwards.  
 
-**Note 1**: AppleALC does not deal with `layout-id` values, it expects you to provide a correct DSDT(SSDT).  
-**Note 2**: AppleALC does not deal with `HDA Hardware Config Resource` `IOKitPersonalities`(yet), it expects you to provide the necessary `IOKitPersonalities` in a separate kext.
+**Note**: AppleALC does not deal with `layout-id` values, it expects you to provide a correct DSDT(SSDT).  
 
 #### How to control AppleALC
 AppleALC accepts different boot arguments to control its behaviour:
