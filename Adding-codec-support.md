@@ -19,15 +19,15 @@ Each codec must contain an Info.plist file describing the necessary changes Appl
  - Revisions — Supported codec revisions (IOHDACodecRevisionID values) in an array (optional, omit for no revision check)
  - Author — Human readable modification author (optional);
  - Files — All the files possibly needed for injection:
-  - Platforms — platform variants (optional):
-   - Path — file path in the codec directory;
-   - MinKernel — minimal suitable major kernel version (optional, see `uname -r` shell command);
-   - MaxKernel — maximum suitable major kernel version (optional).
-  - Layouts — layout variants (optional):
-   - Id — matching layout-id number;
-   - Path — file path in the codec directory;
-   - MinKernel — minimal suitable major kernel version (optional);
-   - MaxKernel — maximum suitable major kernel version (optional).
+   - Platforms — platform variants (optional):
+     - Path — file path in the codec directory;
+     - MinKernel — minimal suitable major kernel version (optional, see `uname -r` shell command);
+     - MaxKernel — maximum suitable major kernel version (optional).
+   - Layouts — layout variants (optional):
+     - Id — matching layout-id number;
+     - Path — file path in the codec directory;
+     - MinKernel — minimal suitable major kernel version (optional);
+     - MaxKernel — maximum suitable major kernel version (optional).
  - Patches — all the binary patches possibly needed for applying in an array (optional):
   - Count — number of required replacements;
   - Find — what to look for;
@@ -36,7 +36,7 @@ Each codec must contain an Info.plist file describing the necessary changes Appl
   - MinKernel — minimal suitable major kernel version (optional);
   - MaxKernel — maximum suitable major kernel version (optional).
 
-#### Step by step algorithm
+#### Step by step algorithm (Xcode is necessary)
 1. Check if your codec vendor is present in [Vendors.plist](https://github.com/vit9696/AppleALC/blob/master/Resources/Vendors.plist) and add it if necessary.
 1. Check if the kexts you plan to patch are present in [Kexts.plist](https://github.com/vit9696/AppleALC/blob/master/Resources/Kexts.plist) and add them if necessary.
 1. Check the paths of IOHDACodecVendorID/IOHDACodecRevisionID/layout-id for your codec in the IORegistry and add them to [CodecLookup.plist](https://github.com/vit9696/AppleALC/blob/master/Resources/CodecLookup.plist) if necessary.
