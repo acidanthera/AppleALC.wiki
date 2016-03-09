@@ -7,6 +7,6 @@ Follow an easy-to-use [guide](https://github.com/vit9696/AppleALC/wiki/Adding-co
 
 #### How to control AppleALC
 AppleALC accepts different boot arguments to control its behaviour:
-- `alc_off` — to disable itself;
-- `alc_dbg` — to print the debugging information (if the extension was compiled in debug mode);
+- `-alcoff` — to disable itself;
+- `-alcdbg` — to print the debugging information (if the extension was compiled in debug mode);
 - `-x` or `-s` will also disable AppleALC.
