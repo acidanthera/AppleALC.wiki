@@ -21,13 +21,13 @@ Each codec must contain an Info.plist file describing the necessary changes Appl
  - Files — All the files possibly needed for injection:
    - Platforms — platform variants (optional):
      - Id — matching layout-id number;
-     - Device - matching device-id number (optional);
+     - Device — matching device-id number (optional);
      - Path — file path in the codec directory;
      - MinKernel — minimal suitable major kernel version (optional, see `uname -r` shell command);
      - MaxKernel — maximum suitable major kernel version (optional).
    - Layouts — layout variants (optional):
      - Id — matching layout-id number;
-     - Device - matching device-id number (optional);
+     - Device — matching device-id number (optional);
      - Path — file path in the codec directory;
      - MinKernel — minimal suitable major kernel version (optional);
      - MaxKernel — maximum suitable major kernel version (optional).
@@ -36,7 +36,7 @@ Each codec must contain an Info.plist file describing the necessary changes Appl
   - Find — what to look for;
   - Replace — what to replace with;
   - Name — kext name from [Kexts.plist](https://github.com/vit9696/AppleALC/blob/master/Resources/Kexts.plist);
-  - Device - matching device-id number (optional);
+  - Device — matching device-id number (optional);
   - MinKernel — minimal suitable major kernel version (optional);
   - MaxKernel — maximum suitable major kernel version (optional).
 
