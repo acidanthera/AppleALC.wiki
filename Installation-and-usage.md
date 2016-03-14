@@ -9,4 +9,5 @@ Follow an easy-to-use [guide](https://github.com/vit9696/AppleALC/wiki/Adding-co
 AppleALC accepts different boot arguments to control its behaviour:
 - `-alcoff` — to disable itself;
 - `-alcdbg` — to print the debugging information (if the extension was compiled in debug mode);
+- `-alclowmem` — to disable memory consuming functionality (like prelinked kernel decompression);
 - `-x` or `-s` will also disable AppleALC.
