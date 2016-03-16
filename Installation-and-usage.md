@@ -11,5 +11,5 @@ AppleALC accepts different boot arguments to control its behaviour:
 - `-alcdbg` — to print the debugging information (if the extension was compiled in debug mode);
 - `-alclowmem` — to disable memory consuming functionality (like prelinked kernel decompression);
 - `-alcpolicy` — to force TrustedBSD policy-based loading mode;
-— `-alciokit` — to force IOService::start-based loading mode;
+- `-alciokit` — to force IOService::start-based loading mode;
 - `-x` or `-s` will also disable AppleALC.
