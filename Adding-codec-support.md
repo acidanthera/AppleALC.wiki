@@ -9,14 +9,28 @@ All the data to be possibly edited exists in [Resources](https://github.com/vit9
  - Paths — Possible kext locations in an array.
 - [CodecLookup.plist](https://github.com/vit9696/AppleALC/blob/master/Resources/CodecLookup.plist) file is meant to let AppleALC detect your codecs by providing the IORegistry lookup paths. All the paths are prefixed, therefore PCI will match PCI0, for example.
  - Tree — array containing the IORegistry path starting from IOService:/PCI/AppleACPIPlatformExpert, its last key is meant to contain IOHDACodecVendorID and IOHDACodecRevisionID properties;
- - layoutNum — Tree path index containing layout-id property starting from 0.
+ - controllerNum — Tree path index containing controller properties (e. g. `layout-id`) starting from 0.
+ - Detect — defines whether to look for codecs in the latest entry (set to YES for analog controllers like Realtek).
+- [Controllers.plist](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist) file is meant to apply global modifications to audio controllers including but not limiting to HDMI audio. Each entry includes the following properties:
+  - Vendor — Vendor name string from [Vendors.plist](https://github.com/vit9696/AppleALC/blob/master/Resources/Vendors.plist);
+  - Device — Device identifier (see `device-id`);
+  - Name — Controller name (any form);
+  - Platform — Matching `AAPL,ig-platform-id` value if is to be present (optional);
+  - Revisions — Supported controller revisions in an array (optional, omit for no revision check);
+  - Patches — all the binary patches possibly needed for applying in an array (optional):
+    - Count — number of required replacements;
+    - Find — what to look for;
+    - Replace — what to replace with;
+    - Name — kext name from [Kexts.plist](https://github.com/vit9696/AppleALC/blob/master/Resources/Kexts.plist);
+    - MinKernel — minimal suitable major kernel version (optional);
+    - MaxKernel — maximum suitable major kernel version (optional).
 
 #### Codec folder structure
 Each codec must contain an Info.plist file describing the necessary changes AppleALC is to make. The other files in the folder may include layout/platform data mentioned in Info.plist. Info.plist should include:
  - Vendor — Vendor name string from [Vendors.plist](https://github.com/vit9696/AppleALC/blob/master/Resources/Vendors.plist);
  - CodecID — Codec identifier (lower 2 bytes of IOHDACodecVendorID);
  - CodecName — Human readable codec name for logging;
- - Revisions — Supported codec revisions (IOHDACodecRevisionID values) in an array (optional, omit for no revision check)
+ - Revisions — Supported codec revisions (IOHDACodecRevisionID values) in an array (optional, omit for no revision check);
  - Author — Human readable modification author (optional);
  - Files — All the files possibly needed for injection:
    - Platforms — platform variants (optional):
