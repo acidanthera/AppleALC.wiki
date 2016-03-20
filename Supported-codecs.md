@@ -17,3 +17,4 @@
 | Conexant | [CX20590](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20590)| 0x100003, layout 12 | 13 (10.9) | — |
 | Intel  | [HD4600 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x0d220003  | 13 (10.9) | — |
 | Intel  | [HD4000 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x01660003, 0x01660009 | 13 (10.9) | — |
+| AMD  | [AMD Radeon R7 370](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)|  | 13 (10.9) | — |
