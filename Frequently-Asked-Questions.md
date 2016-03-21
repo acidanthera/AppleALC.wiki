@@ -21,3 +21,7 @@ There is a hotplug bug on certain codecs, which allows only (front panel) phones
  1. You need to have the [10.7 SDK](https://github.com/phracker/MacOSX-SDKs/tree/master/MacOSX10.7.sdk) installed
  1. Copy usr/include/mach-o/fat.h and usr/include/mach-o/nlist.h to System/Library/Frameworks/Kernel.framework/Versions/A/Headers/mach-o/
  1. Set the Base SDK project property to 10.7
+
+- Why does AppleALC deal with audio patches only, it can modify other kexts?
+AppleALC requires a number of kexts to be loaded before it is able to apply any memory changes due to the nature of its kext/kernel patcher. These kexts generally include HDD, USB, and Network stuff, making it practically useless for side kext patching. Moreover, the bootloaders offer the necessary patching as a convenient and reliable option, which AppleALC has no reason to interfere with.  
+If you _still_ want to use AppleALC for this kind of work, you may do this in private at your own risk.
