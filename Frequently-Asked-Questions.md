@@ -16,3 +16,8 @@ Ask Apple why Mac policy is still not considered KPI, and why the [linkage issue
 
 - Why do I have no sound in Recovery HD?  
 There is a hotplug bug on certain codecs, which allows only (front panel) phones work after booting to Recovery. One could try CodecCommander.kext to fix this issue.
+
+- How do I build AppleALC for 10.7 or 10.8?
+ 1. You need to have the [10.7 SDK](https://github.com/phracker/MacOSX-SDKs/tree/master/MacOSX10.7.sdk) installed
+ 1. Copy usr/include/mach-o/fat.h and usr/include/mach-o/nlist.h to System/Library/Frameworks/Kernel.framework/Versions/A/Headers/mach-o/
+ 1. Set the Base SDK project property to 10.7
