@@ -15,7 +15,7 @@ This kind of functionality is available in a flexible form in all major bootload
 Ask Apple why Mac policy is still not considered KPI, and why the [linkage issue](https://forums.developer.apple.com/thread/20024) is unfixed after a long while. These two can be safely ignored.  
 
 - Why do I have no sound in Recovery HD?  
-There is a hotplug bug on certain codecs, which allows only (front panel) phones work after booting to Recovery. One could try CodecCommander.kext to fix this issue.
+There is a hotplug bug on certain codecs, which allows only (front panel) phones work after booting to Recovery. 
 
 - How do I build AppleALC for 10.7 or 10.8?
  1. You need to have the [10.7 SDK](https://github.com/phracker/MacOSX-SDKs/tree/master/MacOSX10.7.sdk) installed
