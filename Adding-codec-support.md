@@ -61,16 +61,25 @@ Each codec must contain an Info.plist file describing the necessary changes Appl
 
 #### Rules to add Resources 
 Layouts from 1 to 10 reserved for Mirone/Toleda basic patches
+
 Desktop codecs:
+
   - Layout 1, 2, 3 Toleda resources
   - Layout 5, 7 Mirone resources
+
 Laptop codecs:
+
   - Layout 1, 2, 3, 4, 5, 6, 7, 8 Mirone resources
+
 Custom user layouts (both desktop and laptop)
+
   - Layout from 11 to 99
+
 Please don't add Toleda/Mirone resources as Custom User resources under layouts 11-99 to avoid unnesessary duplication and to reduce kext size.
+
 Example:
- Let's take a look on ALC282
+
+Let's take a look on ALC282
 layout3.xml.zlib and layout4.xml.zlib -  Mirone resources for laptops
 layout86.xm.zlib - Custom user resource
 platforms86.xml.zlib - Custon platform relevant to layout86.xm.zlib
