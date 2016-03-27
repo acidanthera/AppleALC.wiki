@@ -1,6 +1,7 @@
 #### Currently supported codecs
 | Vendor | Codec | Revisions | MinKernel | MaxKernel |
 |--------|-------|-----------|-----------|-----------|
+| Realtek | [ALC233](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC233)| layout 3 | 13 (10.9) | — |
 | Realtek | [ALC269](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC269)| 0x100100, 0x100202, layout 1-8, 27, 28, 29 | 13 (10.9) | — |
 | Realtek | [ALC270](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC270)| 0x100100, layout 3, 4, 27, 28 | 13 (10.9) | — |
 | Realtek | [ALC272](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC272)| 0x100001, layout 3 | 13 (10.9) | — |
