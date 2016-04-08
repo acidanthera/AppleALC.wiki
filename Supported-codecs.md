@@ -25,7 +25,7 @@
 | AnalogDevices | [AD1988B](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1988B)| layout 5, 7, 12 | 13 (10.9) | — |
 | AnalogDevices | [AD2000B](https://github.com/vit9696/AppleALC/tree/master/Resources/AD2000B)| layout 5, 7 | 13 (10.9) | — |
 | Conexant | [CX20590](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20590)| 0x100003, layout 3, 12 | 13 (10.9) | — |
-| Conexant | [CX20751/2](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20751_2)| 0x100100, layout 12 | 13 (10.9) | — |
+| Conexant | [CX20751/2](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20751_2)| 0x100100, layout 28 | 13 (10.9) | — |
 | IDT | [IDT92HD81B1X5](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD81B1X5)| layout 12 | 13 (10.9) | — |
 | IDT | [IDT92HD87B1/3](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD87B1_3)| layout 12 | 13 (10.9) | — |
 | IDT | [IDT92HD87B2/4](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD87B2_4)| layout 12 | 13 (10.9) | — |
