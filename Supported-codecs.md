@@ -8,11 +8,16 @@
 | Realtek | [ALC269](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC269)| 0x100004, 0x100100, 0x100202, layout 1-8, 20, 27, 28, 29 | 13 (10.9) | — |
 | Realtek | [ALC270](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC270)| 0x100100, layout 3, 4, 27, 28 | 13 (10.9) | — |
 | Realtek | [ALC272](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC272)| 0x100001, layout 3 | 13 (10.9) | — |
+| Realtek | [ALC275](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC275)| layout 3 | 13 (10.9) | — |
 | Realtek | [ALC280](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC280)| layout 3 | 13 (10.9) | — |
 | Realtek | [ALC282](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC282)| 0x100003, layout 3, 4, 27, 28, 86 | 13 (10.9) | — |
+| Realtek | [ALC283](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC283)| layout 3 | 13 (10.9) | — |
+| Realtek | [ALC284](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC284)| layout 3 | 13 (10.9) | — |
+| Realtek | [ALC288](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC288)| layout 3 | 13 (10.9) | — |
+| Realtek | [ALC290](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC290)| layout 3 | 13 (10.9) | — |
 | Realtek | [ALC662](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC662)| 0x100101, layout 5, 7 | 13 (10.9) | — |
 | Realtek | [ALC663](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC663)| 0x100002, layout 3, 4, 28 | 13 (10.9) | — |
-| Realtek | [ALC668](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC668)| 0x100003, layout 3, 27, 28 | 13 (10.9) | — |
+| Realtek | [ALC668](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC668)| 0x100003, layout 3, 20, 27, 28 | 13 (10.9) | — |
 | Realtek | [ALC882](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC882)| 0x100101, layout 5, 7 | 13 (10.9) | — |
 | Realtek | [ALC883](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC883)| 0x100002, layout 7 | 13 (10.9) | — |
 | Realtek | [ALC885](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC885)| 0x100101, layout 1, 12 | 13 (10.9) | — |
@@ -26,10 +31,16 @@
 | AnalogDevices | [AD2000B](https://github.com/vit9696/AppleALC/tree/master/Resources/AD2000B)| layout 5, 7 | 13 (10.9) | — |
 | Conexant | [CX20590](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20590)| 0x100003, layout 3, 12 | 13 (10.9) | — |
 | Conexant | [CX20751/2](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20751_2)| 0x100100, layout 28 | 13 (10.9) | — |
-| IDT | [IDT92HD81B1X5](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD81B1X5)| layout 12 | 13 (10.9) | — |
+| IDT | [IDT92HD66C3/65](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD66C3_65)| layout 3 | 13 (10.9) | — |
+| IDT | [IDT92HD71B7X](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD71B7X)| layout 3 | 13 (10.9) | — |
+| IDT | [IDT92HD75B2X5](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD75B2X5)| layout 3 | 13 (10.9) | — |
+| IDT | [IDT92HD75B3X5](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD75B3X5)| layout 3 | 13 (10.9) | — |
+| IDT | [IDT92HD99BXX](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD99BXX)| layout 3 | 13 (10.9) | — |
+| IDT | [IDT92HD87B1](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD87B1)| layout 3 | 13 (10.9) | — |
+| IDT | [IDT92HD81B1X5](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD81B1X5)| layout 3 | 13 (10.9) | — |
 | IDT | [IDT92HD87B1/3](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD87B1_3)| layout 12 | 13 (10.9) | — |
 | IDT | [IDT92HD87B2/4](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD87B2_4)| layout 12 | 13 (10.9) | — |
-| IDT | [IDT92HD91BXX](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD91BXX)| layout 12 | 13 (10.9) | — |
+| IDT | [IDT92HD91BXX](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD91BXX)| layout 3 | 13 (10.9) | — |
 | IDT | [IDT92HD95](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD95)| layout 12 | 13 (10.9) | — |
 | VIA | [VT1802](https://github.com/vit9696/AppleALC/tree/master/Resources/VT1802)| 0x100000, layout 3 | 13 (10.9) | — |
 | VIA | [VT2020/2021](https://github.com/vit9696/AppleALC/tree/master/Resources/VT2020_2021)| 0x100100, layout 5, 7 | 13 (10.9) | — |
