@@ -9,7 +9,7 @@
 | Realtek | [ALC270](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC270)| 0x100100, layout 3, 4, 27, 28 | 13 (10.9) | — |
 | Realtek | [ALC272](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC272)| 0x100001, layout 3 | 13 (10.9) | — |
 | Realtek | [ALC275](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC275)| layout 3 | 13 (10.9) | — |
-| Realtek | [ALC280](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC280)| layout 3 | 13 (10.9) | — |
+| Realtek | [ALC280](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC280)| layout 3, 4 | 13 (10.9) | — |
 | Realtek | [ALC282](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC282)| 0x100003, layout 3, 4, 27, 28, 86 | 13 (10.9) | — |
 | Realtek | [ALC283](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC283)| layout 3 | 13 (10.9) | — |
 | Realtek | [ALC284](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC284)| layout 3 | 13 (10.9) | — |
@@ -26,7 +26,7 @@
 | Realtek | [ALC889](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC889)| 0x100001 layout 1, 12 | 13 (10.9) | — |
 | Realtek | [ALC892](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC892)| 0x100302, layout 1, 2, 3, 5, 7 | 13 (10.9) | — |
 | Realtek | [ALC898/ALC899](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC898)| 0x100003, layout 1, 2, 3 | 13 (10.9) | — |
-| Realtek | [ALC1150](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC1150)| 0x100001 layout 1, 2, 3, 5, 7 | 13 (10.9) | — |
+| Realtek | [ALC1150](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC1150)| 0x100001 layout 1, 2, 3, 5, 7 | 12 (10.8) | — |
 | AnalogDevices | [AD1988B](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1988B)| layout 5, 7, 12 | 13 (10.9) | — |
 | AnalogDevices | [AD2000B](https://github.com/vit9696/AppleALC/tree/master/Resources/AD2000B)| layout 5, 7 | 13 (10.9) | — |
 | Conexant | [CX20583](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20583)| layout 3 | 13 (10.9) | — |
