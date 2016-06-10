@@ -9,7 +9,7 @@
 | Realtek | [ALC255](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC255)| layout 3 | 13 (10.9) | — |
 | Realtek | [ALC260](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC260)| layout 12 | 13 (10.9) | — |
 | Realtek | [ALC268](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC268)| layout 3 | 13 (10.9) | — |
-| Realtek | [ALC269](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC269)| 0x100004, 0x100100, 0x100202, layout 1-9, 13, 20, 27, 28, 29 | 13 (10.9) | — |
+| Realtek | [ALC269](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC269)| 0x100004, 0x100100, 0x100202, layout 1-9, 13, 20, 27, 28, 29 | 12 (10.8) | — |
 | Realtek | [ALC270](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC270)| 0x100100, layout 3, 4, 27, 28 | 13 (10.9) | — |
 | Realtek | [ALC272](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC272)| 0x100001, layout 3 | 13 (10.9) | — |
 | Realtek | [ALC275](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC275)| layout 3 | 13 (10.9) | — |
@@ -34,7 +34,7 @@
 | Realtek | [ALC889](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC889)| 0x100004 layout 1, 12 | 13 (10.9) | — |
 | Realtek | [ALC892](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC892)| 0x100302, layout 1, 2, 3, 4 (for laptop), 5, 7 | 13 (10.9) | — |
 | Realtek | [ALC898/ALC899](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC898)| 0x100003, layout 1, 2, 3 | 13 (10.9) | — |
-| Realtek | [ALC1150](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC1150)| 0x100001 layout 1, 2, 3, 5, 7 | 12 (10.9) | — |
+| Realtek | [ALC1150](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC1150)| 0x100001 layout 1, 2, 3, 5, 7 | 12 (10.8) | — |
 | AnalogDevices | [AD1988B](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1988B)| layout 5, 7, 12 | 13 (10.9) | — |
 | AnalogDevices | [AD2000B](https://github.com/vit9696/AppleALC/tree/master/Resources/AD2000B)| layout 5, 7 | 13 (10.9) | — |
 | Conexant | [CX20583](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20583)| layout 3 | 13 (10.9) | — |
