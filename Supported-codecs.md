@@ -55,6 +55,7 @@
 | IDT | [IDT92HD81B1X5](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD81B1X5)| layout 3 | 13 (10.9) | — |
 | IDT | [IDT92HD87B1/3](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD87B1_3)| layout 12 | 13 (10.9) | — |
 | IDT | [IDT92HD87B2/4](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD87B2_4)| layout 12 | 13 (10.9) | — |
+| IDT | [IDT92HD90BXX](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD90BXX)| layout 3 | 13 (10.9) | — |
 | IDT | [IDT92HD91BXX](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD91BXX)| layout 3 | 13 (10.9) | — |
 | IDT | [IDT92HD93BXX](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD93BXX)| 0x100203, layout 12 | 13 (10.9) | — |
 | IDT | [IDT92HD95](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD95)| layout 12 | 13 (10.9) | — |
