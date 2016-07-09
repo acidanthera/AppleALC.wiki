@@ -9,6 +9,7 @@ Follow an easy-to-use [guide](https://github.com/vit9696/AppleALC/wiki/Adding-co
 AppleALC accepts different boot arguments to control its behaviour:
 - `-alcoff` — to disable itself;
 - `-alcdbg` — to print the debugging information (if the extension was compiled in debug mode);
+- `-alcbeta` - to enable AppleALC on unsupported systems (usually unreleased or old ones);
 - `-alclowmem` — to disable memory consuming functionality (like prelinked kernel decompression);
 - `-alcpolicy` — to force TrustedBSD policy-based loading mode;
 - `-alciokit` — to force IOService::start-based loading mode;
