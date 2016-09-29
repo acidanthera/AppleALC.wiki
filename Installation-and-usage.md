@@ -14,3 +14,11 @@ AppleALC accepts different boot arguments to control its behaviour:
 - `-alcpolicy` — to force TrustedBSD policy-based loading mode;
 - `-alciokit` — to force IOService::start-based loading mode;
 - `-x` or `-s` will also disable AppleALC.
+
+#### How to extract the debug log
+After booting with `-alcdbg` run the following commands in Terminal and save the output.
+
+_10.12 and newer_:  
+`log show --predicate 'process == "kernel" AND eventMessage CONTAINS "AppleALC"' --style syslog --source`  
+_10.11 and older_:  
+`cat /var/log/system.log | grep AppleALC`
