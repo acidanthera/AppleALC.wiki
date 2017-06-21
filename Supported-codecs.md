@@ -20,7 +20,7 @@
 | Realtek | [ALC272](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC272)| 0x100001, layout 3, 11 | 13 (10.9) | — |
 | Realtek | [ALC275](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC275)| 0x100005, 0x100008, layout 3, 13, 28 | 13 (10.9) | — |
 | Realtek | [ALC280](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC280)| layout 3, 4, 11 | 13 (10.9) | — |
-| Realtek | [ALC282](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC282)| 0x100003, layout 3, 4, 27, 28, 29, 86 | 12 (10.8) | — |
+| Realtek | [ALC282](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC282)| 0x100003, layout 3, 4, 13, 27, 28, 29, 86 | 12 (10.8) | — |
 | Realtek | [ALC283](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC283)| layout 3, 11, 66 | 13 (10.9) | — |
 | Realtek | [ALC284](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC284)| layout 3 | 13 (10.9) | — |
 | Realtek | [ALC286](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC286)| 0x100002, 0x100003 layout 3 | 13 (10.9) | — |
@@ -64,7 +64,7 @@
 | Conexant | [CX20751/20752](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20751_2)| layout 3, 28 | 13 (10.9) | — |
 | Conexant | [CX20753/4](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20753_4)| layout 3 | 16 (10.12) | — |
 | Conexant | [CX20755](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20755)| layout 3 | 13 (10.9) | — |
-| Conexant | [CX20756](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20756)| layout 3 | 13 (10.9) | — |
+| Conexant | [CX20756](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20756)| layout 3, 13 | 13 (10.9) | — |
 | Conexant | [CX20757](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20757)| layout 3 | 13 (10.9) | — |
 | IDT | [IDT92HD66C3/65](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD66C3_65)| layout 3 | 13 (10.9) | — |
 | IDT | [IDT92HD71B7X](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD71B7X)| layout 3 | 13 (10.9) | — |
