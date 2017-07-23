@@ -16,9 +16,9 @@ AppleALC accepts different boot arguments to control its behaviour:
 - All the [Lilu](https://github.com/vit9696/Lilu) boot arguments affect AppleALC.
 
 #### How to extract the debug log
-After booting with `-alcdbg` run the following commands in Terminal and save the output.
+After booting with `-alcdbg -liludbg` run the following commands in Terminal and save the output.
 
 _10.12 and newer_:  
-`log show --predicate 'process == "kernel" AND eventMessage CONTAINS "AppleALC"' --style syslog --source`  
+`log show --predicate 'process == "kernel" AND (eventMessage CONTAINS "AppleALC" OR eventMessage CONTAINS "Lilu")' --style syslog --source`  
 _10.11 and older_:  
-`cat /var/log/system.log | grep AppleALC`
+`cat /var/log/system.log | egrep '(AppleALC|Lilu)'`
