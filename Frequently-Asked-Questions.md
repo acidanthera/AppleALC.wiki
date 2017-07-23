@@ -1,4 +1,4 @@
-####Frequently Asked Questions
+#### Frequently Asked Questions
 - What do I need to do with my previous sound modifications?  
 You must remove any of them except the DSDT edits in any form (be that done via your bootloader or by manually written SSDT files) and CodecCommander.kext if you use it. All the other changes including modified AppleHDA.kext, VoodooHDA.kext, HDAEnabler.kext, AppleHDADisabler.kext, realtekALC.kext, bootloader kext patches if any, etc. are to removed.  
 
