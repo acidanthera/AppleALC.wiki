@@ -11,7 +11,7 @@
 | Realtek | [ALC3236](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC233)| layout 4, 5, 28, 29 | 13 (10.9) | — |
 | Realtek | [ALC255](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC255)| layout 3, 13, 17, 27, 28 | 13 (10.9) | — |
 | Realtek | [ALC256 (3246)](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC256)| layout 13 | 13 (10.9) | — |
-| Realtek | [ALC260](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC260)| layout 12 | 13 (10.9) | — |
+| Realtek | [ALC260](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC260)| layout 11, 12 | 13 (10.9) | — |
 | Realtek | [ALC262](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC262)| 0x100202 layout 11 | 13 (10.9) | — |
 | Realtek | [ALC268](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC268)| layout 3 | 13 (10.9) | — |
 | Realtek | [ALC269](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC269)| 0x100004, 0x100100, 0x100202, 0x100203 layout 1-9, 11, 13, 14, 15, 19, 20, 27, 28, 29, 32, 33, 35, 40, 76 | 12 (10.8) | — |
@@ -49,7 +49,7 @@
 | Realtek | [ALC1220](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC1220)| 0x100003, layout 1, 2, 5, 7, 11 | 15 (10.11) | — |
 | Realtek | [ALCS1220A](https://github.com/vit9696/AppleALC/tree/master/Resources/ALCS1220A)| layout 1, 2, 5, 7 | 15 (10.11) | — |
 | AnalogDevices | [AD1984](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1984)| 0x100400, layout 11 | 13 (10.9) | — |
-| AnalogDevices | [AD1984A](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1984A)| 0x100400, layout 11 | 13 (10.9) | — |
+| AnalogDevices | [AD1984A](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1984A)| 0x100400, layout 11, 13 | 13 (10.9) | — |
 | AnalogDevices | [AD1988B](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1988B)| layout 5, 7, 12 | 13 (10.9) | — |
 | AnalogDevices | [AD2000B](https://github.com/vit9696/AppleALC/tree/master/Resources/AD2000B)| layout 5, 7 | 13 (10.9) | — |
 | Conexant | [CX8050](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8050)| layout 3 | 16 (10.12) | — |
@@ -91,5 +91,4 @@
 | Intel  | [HD520 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x19160000 | 15 (10.11) | — |
 | Intel  | [HD530 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x19160000, 0x191B0000, 0x19120000 | 15 (10.11) | — |
 | Intel  | [HD630 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x59120000 | 15 (10.11) | — |
-
-
+| AMD  | [Radeon 290X](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 15 (10.11) | — |
