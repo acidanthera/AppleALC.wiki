@@ -15,7 +15,7 @@
 | Realtek | [ALC260](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC260)| layout 11, 12 | 13 (10.9) | — |
 | Realtek | [ALC262](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC262)| 0x100202 layout 11, 12 | 13 (10.9) | — |
 | Realtek | [ALC268](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC268)| layout 3 | 13 (10.9) | — |
-| Realtek | [ALC269](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC269)| 0x100004, 0x100100, 0x100202, 0x100203 layout 1-9, 11, 13, 14, 15, 16, 19, 20, 27, 28, 29, 32, 33, 35, 40, 76 | 12 (10.8) | — |
+| Realtek | [ALC269](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC269)| 0x100004, 0x100100, 0x100202, 0x100203 layout 1-9, 11, 13, 14, 15, 16, 18, 19, 20, 27, 28, 29, 32, 33, 35, 40, 76 | 12 (10.8) | — |
 | Realtek | [ALC270](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC270)| 0x100100, layout 3, 4, 27, 28 | 13 (10.9) | — |
 | Realtek | [ALC271x](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC269)| layout 9, 31 | 12 (10.8) | — |
 | Realtek | [ALC272](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC272)| 0x100001, layout 3, 11 | 13 (10.9) | — |
@@ -31,7 +31,7 @@
 | Realtek | [ALC292](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC292)| layout 12, 28 | 13 (10.9) | — |
 | Realtek | [ALC293](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC293)| layout 28, 29 | 13 (10.9) | — |
 | Realtek | [ALC295](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC295)| layout 3, 28 | 13 (10.9) | — |
-| Realtek | [ALC298](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC298)| 0x100103, layout 3, 13, 28, 72 | 13 (10.9) | — |
+| Realtek | [ALC298](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC298)| 0x100103, layout 3, 11, 13, 28, 72 | 13 (10.9) | — |
 | Realtek | [ALC662](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC662)| 0x100101, 0x100300 layout 5, 7, 11, 12, 13 | 13 (10.9) | — |
 | Realtek | [ALC663](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC663)| 0x100002, layout 3, 4, 28 | 13 (10.9) | — |
 | Realtek | [ALC665](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC665)| layout 12, 13 | 13 (10.9) | — |
@@ -83,7 +83,7 @@
 | IDT | [IDT92HD93BXX](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD93BXX)| 0x100203, layout 12 | 13 (10.9) | — |
 | IDT | [IDT92HD95](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD95)| layout 12 | 13 (10.9) | — |
 | VIA | [VT1802](https://github.com/vit9696/AppleALC/tree/master/Resources/VT1802)| 0x100000, layout 3, 33 | 13 (10.9) | — |
-| VIA | [VT2020/2021](https://github.com/vit9696/AppleALC/tree/master/Resources/VT2020_2021)| 0x100100, layout 5, 7 | 13 (10.9) | — |
+| VIA | [VT2020/2021](https://github.com/vit9696/AppleALC/tree/master/Resources/VT2020_2021)| 0x100100, layout 5, 7, 9 | 13 (10.9) | — |
 | Intel  | [HD4000 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x01660003, 0x01660009, 0x0166000A | 13 (10.9) | — |
 | Intel  | [HD4600 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x0d220003  | 13 (10.9) | — |
 | Intel  | [HD5500 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x16260006 | 15 (10.11) | — |
