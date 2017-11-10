@@ -28,7 +28,7 @@
 | Realtek | [ALC288](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC288)| layout 3, 13 | 13 (10.9) | — |
 | Realtek | [ALC290](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC290)| layout 3, 28 | 13 (10.9) | — |
 | Realtek | [ALC3241](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC290)| layout 4 | 13 (10.9) | — |
-| Realtek | [ALC292](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC292)| layout 12, 28 | 13 (10.9) | — |
+| Realtek | [ALC292](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC292)| layout 12, 18,  28 | 13 (10.9) | — |
 | Realtek | [ALC293](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC293)| layout 28, 29 | 13 (10.9) | — |
 | Realtek | [ALC295](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC295)| layout 3, 28 | 13 (10.9) | — |
 | Realtek | [ALC298](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC298)| 0x100103, layout 3, 11, 13, 28, 29, 72 | 13 (10.9) | — |
@@ -76,7 +76,7 @@
 | IDT | [IDT92HD87B1](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD87B1)| layout 3 | 13 (10.9) | — |
 | IDT | [IDT92HD81B1C5](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD81B1C5)| layout 3, 11 | 13 (10.9) | — |
 | IDT | [IDT92HD81B1X5](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD81B1X5)| layout 3, 11, 12, 20, 21, 28 | 13 (10.9) | — |
-| IDT | [IDT92HD87B1/3](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD87B1_3)| layout 12 | 13 (10.9) | — |
+| IDT | [IDT92HD87B1/3](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD87B1_3)| layout 12, 13 | 13 (10.9) | — |
 | IDT | [IDT92HD87B2/4](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD87B2_4)| layout 12 | 13 (10.9) | — |
 | IDT | [IDT92HD90BXX](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD90BXX)| layout 3, 12 | 13 (10.9) | — |
 | IDT | [IDT92HD91BXX](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD91BXX)| 0x100102, 0x100303 layout 3, 12, 33 | 13 (10.9) | — |
