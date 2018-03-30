@@ -89,7 +89,7 @@
 | VIA | [VT1802](https://github.com/vit9696/AppleALC/tree/master/Resources/VT1802)| 0x100000, layout 3, 33 | 13 (10.9) | — |
 | VIA | [VT2020/2021](https://github.com/vit9696/AppleALC/tree/master/Resources/VT2020_2021)| 0x100100, layout 5, 7, 9 | 13 (10.9) | — |
 | Intel  | [HD4000 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x01660003, 0x01660009, 0x0166000A | 13 (10.9) | — |
-| Intel  | [HD4600 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x0d220003  | 13 (10.9) | — |
+| Intel  | [HD4x00 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x0d220003, 0x0a260005  | 13 (10.9) | — |
 | Intel  | [HD5500 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x16260006 | 15 (10.11) | — |
 | Intel  | [HD5600 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x16260006 | 15 (10.11) | — |
 | Intel  | [HD6000 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x16260004 | 15 (10.11) | — |
