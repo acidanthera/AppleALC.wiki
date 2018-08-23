@@ -9,7 +9,7 @@ Follow an easy-to-use [guide](https://github.com/vit9696/AppleALC/wiki/Adding-co
 
 #### How to control AppleALC
 AppleALC accepts different boot arguments to control its behaviour:
-- `alcid=layout` — to set value layout;
+- `alcid=layout` — to set value `layout-id`;
 - `-alcoff` — to disable itself;
 - `-alcdbg` — to print the debugging information (if the extension was compiled in debug mode);
 - `-alcbeta` - to enable AppleALC on unsupported systems (usually unreleased or old ones);
