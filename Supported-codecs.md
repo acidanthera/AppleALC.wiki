@@ -90,16 +90,6 @@
 | IDT | [IDT92HD95](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD95)| layout 12 | 13 (10.9) | — |
 | VIA | [VT1802](https://github.com/vit9696/AppleALC/tree/master/Resources/VT1802)| 0x100000, layout 3, 33 | 13 (10.9) | — |
 | VIA | [VT2020/2021](https://github.com/vit9696/AppleALC/tree/master/Resources/VT2020_2021)| 0x100100, layout 5, 7, 9 | 13 (10.9) | — |
-| Intel  | [HD3000 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| snb-platform-id 0x00030010, 0x00010000 | 13 (10.9) | — |
-| Intel  | [HD4000 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x01660003, 0x01660009, 0x0166000A | 13 (10.9) | — |
-| Intel  | [HD4x00 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x0d220003, 0x0a260005  | 13 (10.9) | — |
-| Intel  | [HD5500 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x16260006 | 15 (10.11) | — |
-| Intel  | [HD5600 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x16260006 | 15 (10.11) | — |
-| Intel  | [HD6000 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x16260004 | 15 (10.11) | — |
-| Intel  | [HD515 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x191E0000 | 15 (10.11) | — |
-| Intel  | [HD520 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x19160000 | 15 (10.11) | — |
-| Intel  | [HD530 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x19160000, 0x191B0000, 0x19120000 | 15 (10.11) | — |
-| Intel  | [HD630 HDMI](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| ig-platform-id 0x59120000 | 15 (10.11) | — |
 | AMD  | [Radeon 290/290X](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 15 (10.11) | — |
 | Nvidia  | [GK208](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
 | Nvidia  | [GM200](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
