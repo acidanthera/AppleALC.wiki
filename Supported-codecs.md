@@ -6,7 +6,7 @@
 | CirrusLogic | [CS4213](https://github.com/vit9696/AppleALC/tree/master/Resources/CS4213)| 0x100100 layout 28 | 13 (10.9) | — |
 | Realtek | [ALC221](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC221)| layout 11 | 12 (10.8) | — |
 | Realtek | [ALC225/ALC3253](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC225)| layout 28, 30, 33 | 13 (10.9) | — |
-| Realtek | [ALC230](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC230)| layout 13 | 13 (10.9) | — |
+| Realtek | [ALC230](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC230)| layout 13, 20 | 13 (10.9) | — |
 | Realtek | [ALC233](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC233)| layout 3, 13, 27, 32, 33 | 13 (10.9) | — |
 | Realtek | [ALC235](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC235)| layout 3, 11, 28 | 13 (10.9) | — |
 | Realtek | [ALC236](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC236)| 0x100001, 0x100002 layout 3, 11, 13, 15 | 13 (10.9) | — |
