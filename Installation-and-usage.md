@@ -5,8 +5,9 @@ Note that [Lilu](https://github.com/vit9696/Lilu) must also be present for Apple
 
 Follow an easy-to-use [guide](https://github.com/vit9696/AppleALC/wiki/Adding-codec-support) to add your codec support if it is not here yet. Please share your successful results afterwards.  
 
-**Note**: It is necessary to set value `layout-id` in `Devices-Properties` or boot arguments.
-
+**Note**: It is necessary to set value `layout-id` in `Devices-Properties` or boot arguments.  
+HDEF device locations `PciRoot`, [gfxutil](https://github.com/acidanthera/gfxutil) may be used: `gfxutil -f HDEF`  
+  
 #### How to control AppleALC
 AppleALC accepts different boot arguments to control its behaviour:
 - `alcid=layout` — to set value `layout-id`;
