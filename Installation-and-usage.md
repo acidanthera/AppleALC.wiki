@@ -7,6 +7,9 @@ Follow an easy-to-use [guide](https://github.com/vit9696/AppleALC/wiki/Adding-co
 
 **Note**: It is necessary to set value `layout-id` in `Devices-Properties` or boot arguments.  
 HDEF device locations `PciRoot`, [gfxutil](https://github.com/acidanthera/gfxutil) may be used: `gfxutil -f HDEF`  
+Do not use renaming HDAS to HDEF, B0D3 to HDAU, etc.  
+Disable FixHDA, AddHDMI and UseIntelHDMI.  
+Set Devices → Audio → Inject = NO (string!)  
   
 #### How to control AppleALC
 AppleALC accepts different boot arguments to control its behaviour:
