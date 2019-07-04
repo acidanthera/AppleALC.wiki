@@ -62,6 +62,7 @@
 | Conexant | [CX8070/CX11880](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8070)| layout 15 | 13 (10.9) | — |
 | Conexant | [CX8150](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8150)| layout 21 | 13 (10.9) | — |
 | Conexant | [CX8200](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8200)| layout 3, 15, 21 | 16 (10.12) | — |
+| Conexant | [CX8400](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8400)| layout 12 | 13 (10.9) | — |
 | Conexant | [CX20561](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20561)| 0x100000, layout 11 | 13 (10.9) | — |
 | Conexant | [CX20583](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20583)| layout 3 | 13 (10.9) | — |
 | Conexant | [CX20585](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20585)| layout 3, 13 | 13 (10.9) | — |
