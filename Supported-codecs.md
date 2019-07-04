@@ -39,6 +39,7 @@
 | Realtek | [ALC668](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC668)| 0x100003, layout 3, 20, 27, 28, 29 | 13 (10.9) | — |
 | Realtek | [ALC670](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC670)| 0x100002, layout 12 | 13 (10.9) | — |
 | Realtek | [ALC671](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC671)| layout 12, 15 | 13 (10.9) | — |
+| Realtek | [ALC700](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC700)| layout 11 | 13 (10.9) | — |
 | Realtek | [ALC882](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC882)| 0x100101, layout 5, 7 | 13 (10.9) | — |
 | Realtek | [ALC883](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC883)| 0x100002, layout 7 | 13 (10.9) | — |
 | Realtek | [ALC885](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC885)| 0x100101, 0x100103 layout 1, 12, 15 | 13 (10.9) | — |
