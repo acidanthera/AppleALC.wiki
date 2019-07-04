@@ -50,7 +50,7 @@
 | Realtek | [ALC898/ALC899](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC898)| 0x100003, layout 1, 2, 3, 5, 7, 11, 13, 28, 65, 66, 98, 99, 101 | 13 (10.9) | — |
 | Realtek | [ALC1150](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC1150)| 0x100001, layout 1, 2, 3, 5, 7, 11 | 12 (10.8) | — |
 | Realtek | [ALC1220](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC1220)| 0x100003, layout 1, 2, 3, 5, 7, 11, 13, 15, 16, 27, 28, 34 | 15 (10.11) | — |
-| Realtek | [ALCS1220A](https://github.com/vit9696/AppleALC/tree/master/Resources/ALCS1220A)| layout 1, 2, 3, 5, 7, 20, 21 | 15 (10.11) | — |
+| Realtek | [ALCS1220A](https://github.com/vit9696/AppleALC/tree/master/Resources/ALCS1220A)| layout 1, 2, 3, 5, 7, 11, 20, 21 | 15 (10.11) | — |
 | AnalogDevices | [AD1984](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1984)| 0x100400, layout 11 | 13 (10.9) | — |
 | AnalogDevices | [AD1984A](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1984A)| 0x100400, layout 11, 13, 44 | 13 (10.9) | — |
 | AnalogDevices | [AD1988B](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1988B)| layout 5, 7, 12 | 13 (10.9) | — |
