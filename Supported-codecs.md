@@ -93,21 +93,6 @@
 | Realtek | [ALC1220](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC1220)| 0x100003, layout 1, 2, 3, 5, 7, 11, 13, 15, 16, 27, 28, 29, 34 | 15 (10.11) | — |
 | Realtek | [ALCS1200A](https://github.com/vit9696/AppleALC/tree/master/Resources/ALCS1200A)| layout 1, 2, 3 | 12 (10.8) | — |
 | Realtek | [ALCS1220A](https://github.com/vit9696/AppleALC/tree/master/Resources/ALCS1220A)| layout 1, 2, 3, 5, 7, 11, 20, 21 | 15 (10.11) | — |
-| IDT | [IDT92HD66C3/65](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD66C3_65)| layout 3 | 13 (10.9) | — |
-| IDT | [IDT92HD71B7X](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD71B7X)| layout 3 | 13 (10.9) | — |
-| IDT | [IDT92HD73C1X5](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD73C1X5)| layout 19, 21 | 13 (10.9) | — |
-| IDT | [IDT92HD75B2X5](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD75B2X5)| layout 3 | 13 (10.9) | — |
-| IDT | [IDT92HD75B3X5](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD75B3X5)| layout 3, 11 | 13 (10.9) | — |
-| IDT | [IDT92HD99BXX](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD99BXX)| layout 3 | 13 (10.9) | — |
-| IDT | [IDT92HD87B1](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD87B1)| layout 3 | 13 (10.9) | — |
-| IDT | [IDT92HD81B1C5](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD81B1C5)| layout 3, 11 | 13 (10.9) | — |
-| IDT | [IDT92HD81B1X5](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD81B1X5)| layout 3, 11, 12, 20, 21, 28 | 13 (10.9) | — |
-| IDT | [IDT92HD87B1/3](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD87B1_3)| layout 12, 13 | 13 (10.9) | — |
-| IDT | [IDT92HD87B2/4](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD87B2_4)| layout 12 | 13 (10.9) | — |
-| IDT | [IDT92HD90BXX](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD90BXX)| layout 3, 12 | 13 (10.9) | — |
-| IDT | [IDT92HD91BXX](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD91BXX)| 0x100102, 0x100303 layout 3, 12, 13, 33, 84 | 13 (10.9) | — |
-| IDT | [IDT92HD93BXX](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD93BXX)| 0x100203, layout 12 | 13 (10.9) | — |
-| IDT | [IDT92HD95](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD95)| layout 12 | 13 (10.9) | — |
 | SigmaTel | [STAC9200](https://github.com/vit9696/AppleALC/tree/master/Resources/STAC9200)| 0x102201, layout 11 | 12 (10.8) | — |
 | VIA | [VT1705](https://github.com/vit9696/AppleALC/tree/master/Resources/VT1705)| 0x100000, layout 21 | 13 (10.9) | — |
 | VIA | [VT1802](https://github.com/vit9696/AppleALC/tree/master/Resources/VT1802)| 0x100000, layout 3, 33, 65 | 13 (10.9) | — |
