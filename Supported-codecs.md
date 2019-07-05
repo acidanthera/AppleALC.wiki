@@ -78,25 +78,6 @@
 | Realtek | [ALC1220](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC1220)| 0x100003, layout 1, 2, 3, 5, 7, 11, 13, 15, 16, 27, 28, 29, 34 | 15 (10.11) | — |
 | Realtek | [ALCS1200A](https://github.com/vit9696/AppleALC/tree/master/Resources/ALCS1200A)| layout 1, 2, 3 | 12 (10.8) | — |
 | Realtek | [ALCS1220A](https://github.com/vit9696/AppleALC/tree/master/Resources/ALCS1220A)| layout 1, 2, 3, 5, 7, 11, 20, 21 | 15 (10.11) | — |
-| Conexant | [CX8050](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8050)| layout 3 | 16 (10.12) | — |
-| Conexant | [CX8070/CX11880](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8070)| layout 15 | 13 (10.9) | — |
-| Conexant | [CX8150](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8150)| layout 21 | 13 (10.9) | — |
-| Conexant | [CX8200](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8200)| layout 3, 15, 21 | 16 (10.12) | — |
-| Conexant | [CX8400](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8400)| layout 12 | 13 (10.9) | — |
-| Conexant | [CX20561](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20561)| 0x100000, layout 11 | 13 (10.9) | — |
-| Conexant | [CX20583](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20583)| layout 3 | 13 (10.9) | — |
-| Conexant | [CX20585](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20585)| layout 3, 13 | 13 (10.9) | — |
-| Conexant | [CX20588](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20588)| layout 3 | 13 (10.9) | — |
-| Conexant | [CX20590](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20590)| 0x100000, 0x100002, 0x100003, layout 3, 12, 13, 14, 28 | 13 (10.9) | — |
-| Conexant | [CX20641](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20641)| layout 11, 13 | 13 (10.9) | — |
-| Conexant | [CX20642](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20642)| layout 11, 13 | 13 (10.9) | — |
-| Conexant | [CX20722](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20722)| layout 3 | 16 (10.12) | — |
-| Conexant | [CX20724](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20724)| layout 3, 13 | 13 (10.9) | — |
-| Conexant | [CX20751/CX20752](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20751_2)| layout 3, 21, 28 | 13 (10.9) | — |
-| Conexant | [CX20753/CX20754](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20753_4)| layout 3, 14, 15, 21 | 16 (10.12) | — |
-| Conexant | [CX20755](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20755)| layout 3 | 13 (10.9) | — |
-| Conexant | [CX20756](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20756)| layout 3, 13 | 13 (10.9) | — |
-| Conexant | [CX20757](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20757)| layout 3, 28 | 13 (10.9) | — |
 | IDT | [IDT92HD66C3/65](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD66C3_65)| layout 3 | 13 (10.9) | — |
 | IDT | [IDT92HD71B7X](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD71B7X)| layout 3 | 13 (10.9) | — |
 | IDT | [IDT92HD73C1X5](https://github.com/vit9696/AppleALC/tree/master/Resources/IDT92HD73C1X5)| layout 19, 21 | 13 (10.9) | — |
