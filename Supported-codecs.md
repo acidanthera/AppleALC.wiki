@@ -1,6 +1,11 @@
 #### Currently supported codecs v1.3.9
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
+| AnalogDevices | [AD1984](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1984)| 0x100400, layout 11 | 13 (10.9) | — |
+| AnalogDevices | [AD1984A](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1984A)| 0x100400, layout 11, 13, 44 | 13 (10.9) | — |
+| AnalogDevices | [AD1988A](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1988A)| layout 12 | 13 (10.9) | — |
+| AnalogDevices | [AD1988B](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1988B)| layout 5, 7, 12 | 13 (10.9) | — |
+| AnalogDevices | [AD2000B](https://github.com/vit9696/AppleALC/tree/master/Resources/AD2000B)| layout 5, 7 | 13 (10.9) | — |
 | Creative | [CA0132](https://github.com/vit9696/AppleALC/tree/master/Resources/CA0132)| 0x100918 layout 0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12 | 13 (10.9) | — |
 | CirrusLogic | [CS4210](https://github.com/vit9696/AppleALC/tree/master/Resources/CS4210)| 0x100101 layout 13 | 13 (10.9) | — |
 | CirrusLogic | [CS4213](https://github.com/vit9696/AppleALC/tree/master/Resources/CS4213)| 0x100100 layout 28 | 13 (10.9) | — |
@@ -54,11 +59,6 @@
 | Realtek | [ALC1220](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC1220)| 0x100003, layout 1, 2, 3, 5, 7, 11, 13, 15, 16, 27, 28, 29, 34 | 15 (10.11) | — |
 | Realtek | [ALCS1200A](https://github.com/vit9696/AppleALC/tree/master/Resources/ALCS1200A)| layout 1, 2, 3 | 12 (10.8) | — |
 | Realtek | [ALCS1220A](https://github.com/vit9696/AppleALC/tree/master/Resources/ALCS1220A)| layout 1, 2, 3, 5, 7, 11, 20, 21 | 15 (10.11) | — |
-| AnalogDevices | [AD1984](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1984)| 0x100400, layout 11 | 13 (10.9) | — |
-| AnalogDevices | [AD1984A](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1984A)| 0x100400, layout 11, 13, 44 | 13 (10.9) | — |
-| AnalogDevices | [AD1988A](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1988A)| layout 12 | 13 (10.9) | — |
-| AnalogDevices | [AD1988B](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1988B)| layout 5, 7, 12 | 13 (10.9) | — |
-| AnalogDevices | [AD2000B](https://github.com/vit9696/AppleALC/tree/master/Resources/AD2000B)| layout 5, 7 | 13 (10.9) | — |
 | Conexant | [CX8050](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8050)| layout 3 | 16 (10.12) | — |
 | Conexant | [CX8070/CX11880](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8070)| layout 15 | 13 (10.9) | — |
 | Conexant | [CX8150](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8150)| layout 21 | 13 (10.9) | — |
