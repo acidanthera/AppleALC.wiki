@@ -9,6 +9,25 @@
 | Creative | [CA0132](https://github.com/vit9696/AppleALC/tree/master/Resources/CA0132)| 0x100918 layout 0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12 | 13 (10.9) | — |
 | CirrusLogic | [CS4210](https://github.com/vit9696/AppleALC/tree/master/Resources/CS4210)| 0x100101 layout 13 | 13 (10.9) | — |
 | CirrusLogic | [CS4213](https://github.com/vit9696/AppleALC/tree/master/Resources/CS4213)| 0x100100 layout 28 | 13 (10.9) | — |
+| Conexant | [CX8050](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8050)| layout 3 | 16 (10.12) | — |
+| Conexant | [CX8070/CX11880](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8070)| layout 15 | 13 (10.9) | — |
+| Conexant | [CX8150](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8150)| layout 21 | 13 (10.9) | — |
+| Conexant | [CX8200](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8200)| layout 3, 15, 21 | 16 (10.12) | — |
+| Conexant | [CX8400](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8400)| layout 12 | 13 (10.9) | — |
+| Conexant | [CX20561](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20561)| 0x100000, layout 11 | 13 (10.9) | — |
+| Conexant | [CX20583](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20583)| layout 3 | 13 (10.9) | — |
+| Conexant | [CX20585](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20585)| layout 3, 13 | 13 (10.9) | — |
+| Conexant | [CX20588](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20588)| layout 3 | 13 (10.9) | — |
+| Conexant | [CX20590](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20590)| 0x100000, 0x100002, 0x100003, layout 3, 12, 13, 14, 28 | 13 (10.9) | — |
+| Conexant | [CX20641](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20641)| layout 11, 13 | 13 (10.9) | — |
+| Conexant | [CX20642](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20642)| layout 11, 13 | 13 (10.9) | — |
+| Conexant | [CX20722](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20722)| layout 3 | 16 (10.12) | — |
+| Conexant | [CX20724](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20724)| layout 3, 13 | 13 (10.9) | — |
+| Conexant | [CX20751/CX20752](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20751_2)| layout 3, 21, 28 | 13 (10.9) | — |
+| Conexant | [CX20753/CX20754](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20753_4)| layout 3, 14, 15, 21 | 16 (10.12) | — |
+| Conexant | [CX20755](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20755)| layout 3 | 13 (10.9) | — |
+| Conexant | [CX20756](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20756)| layout 3, 13 | 13 (10.9) | — |
+| Conexant | [CX20757](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20757)| layout 3, 28 | 13 (10.9) | — |
 | Realtek | [ALC221](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC221)| layout 11, 15 | 12 (10.8) | — |
 | Realtek | [ALC225/ALC3253](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC225)| layout 28, 30, 33 | 13 (10.9) | — |
 | Realtek | [ALC230](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC230)| layout 13, 20 | 13 (10.9) | — |
