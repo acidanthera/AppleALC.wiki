@@ -1,4 +1,4 @@
-#### Currently supported codecs v1.3.9
+#### Currently supported codecs  
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
 | AnalogDevices | [AD1984](https://github.com/vit9696/AppleALC/tree/master/Resources/AD1984)| 0x100400, layout 11 | 13 (10.9) | — |
