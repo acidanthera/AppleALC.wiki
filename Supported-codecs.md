@@ -64,7 +64,7 @@
 | Realtek | [ALC282](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC282)| 0x100003, layout 3, 4, 13, 22, 27, 28, 29, 41, 43, 51, 76, 86, 127 | 12 (10.8) | — |
 | Realtek | [ALC283](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC283)| layout 1, 3, 11, 15, 44, 66 | 13 (10.9) | — |
 | Realtek | [ALC284](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC284)| layout 3 | 13 (10.9) | — |
-| Realtek | [ALC285](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC285)| layout 11, 21 | 13 (10.9) | — |
+| Realtek | [ALC285](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC285)| layout 11, 21, 31 | 13 (10.9) | — |
 | Realtek | [ALC286](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC286)| 0x100002, 0x100003 layout 3, 11 | 13 (10.9) | — |
 | Realtek | [ALC288](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC288)| layout 3, 13, 23 | 13 (10.9) | — |
 | Realtek | [ALC289](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC289)| layout 23 | 13 (10.9) | — |
