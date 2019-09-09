@@ -124,4 +124,4 @@
 | Nvidia  | [GP106](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
 | Nvidia  | [GP107](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
 | Nvidia  | [GP108](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
-| Nvidia  | [GTX860M](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
+| Nvidia  | [GTX860M](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13) | — |
