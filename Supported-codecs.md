@@ -108,9 +108,10 @@
 | AMDZEN  | [Controller 0x15E3](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| |  | — |
 | Intel  | [HD4600](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
 | Intel  | [Atom Z36xxx/Z37xxx](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
-| Intel  | [Z97 HDEF controller](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
-| Intel  | [X99 HDEF controller r1](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
-| Intel  | [X99 HDEF controller r2](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
+| Intel  | [Z97 controller](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
+| Intel  | [X99 controller r1](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
+| Intel  | [X99 controller r2](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
+| Intel  | [WhiskeyLake](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 16 (10.12) | — |
 | Nvidia  | [GK208](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
 | Nvidia  | [GM200](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
 | Nvidia  | [GM204](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
