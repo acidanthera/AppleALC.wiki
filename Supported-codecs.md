@@ -102,7 +102,7 @@
 | VIA | [VT2020/VT2021](https://github.com/vit9696/AppleALC/tree/master/Resources/VT2020_2021)| 0x100100, layout 5, 7, 9 | 13 (10.9) | — |
 | AMD  | [Radeon 290/290X](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 15 (10.11) | — |
 | AMD  | [Radeon R9 Fury/R9 Fury X](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 15 (10.11) | — |
-| AMD  | [Vega-M](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 15 (10.11) | — |
+| AMD  | [Vega-M](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| |  | — |
 | Intel  | [HD4600](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
 | Nvidia  | [GK208](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
 | Nvidia  | [GM200](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
