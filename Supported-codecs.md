@@ -112,6 +112,9 @@
 | Intel  | [X99 controller r1](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
 | Intel  | [X99 controller r2](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
 | Intel  | [WhiskeyLake](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 16 (10.12) | — |
+| Intel  | [200 Series Mobile](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 16 (10.12) | — |
+| Intel  | [200 Series](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 16 (10.12) | — |
+| Intel  | [300 Series](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 16 (10.12) | — |
 | Nvidia  | [GK208](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
 | Nvidia  | [GM200](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
 | Nvidia  | [GM204](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
