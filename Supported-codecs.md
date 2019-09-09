@@ -19,6 +19,7 @@
 | Conexant | [CX20585](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20585)| layout 3, 13 | 13 (10.9) | — |
 | Conexant | [CX20588](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20588)| layout 3 | 13 (10.9) | — |
 | Conexant | [CX20590](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20590)| 0x100000, 0x100002, 0x100003, layout 3, 12, 13, 14, 28 | 13 (10.9) | — |
+| Conexant | [CX20632](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20632)| layout 28 | 13 (10.9) | — |
 | Conexant | [CX20641](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20641)| layout 11, 13 | 13 (10.9) | — |
 | Conexant | [CX20642](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20642)| layout 11, 13 | 13 (10.9) | — |
 | Conexant | [CX20722](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20722)| layout 3 | 16 (10.12) | — |
