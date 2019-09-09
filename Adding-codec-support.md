@@ -85,4 +85,4 @@ layout86.xml.zlib - Custom user resource
 platforms86.xml.zlib - Custom platform relevant to layout86.xml.zlib  
 platformsM3.xml.zlib and platformsM4.xml.zlib - Mirone platform relevant to Mirone's layout 3 and 4  
 
-In codec info.plist and PinConfig info.plist please make comment line on every item you add for platform and layouts with description (Human readable codec name, author(Mirone, Toleda or Custom). If custom - determine the model of laptop or motherboard and yourname.  
+In codec info.plist and PinConfig info.plist please make comment line on every item you add for platform and layouts with description (Human readable codec name, author(Mirone, Toleda or Custom). If custom - determine the model of laptop or motherboard and your name.  
