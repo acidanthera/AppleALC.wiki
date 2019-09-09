@@ -109,8 +109,8 @@
 | Intel  | [HD4600](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
 | Intel  | [Atom Z36xxx/Z37xxx](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
 | Intel  | [Z97 controller](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
-| Intel  | [X99 controller r1](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
-| Intel  | [X99 controller r2](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
+| Intel  | [X99 controller 0x8D20](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
+| Intel  | [X99 controller 0x8D21](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 13 (10.9) | — |
 | Intel  | [WhiskeyLake](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 16 (10.12) | — |
 | Intel  | [200 Series Mobile](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 16 (10.12) | — |
 | Intel  | [200 Series](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 16 (10.12) | — |
