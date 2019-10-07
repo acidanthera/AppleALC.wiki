@@ -19,7 +19,7 @@
 | Conexant | [CX20585](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20585)| layout 3, 13 | 13 (10.9) | — |
 | Conexant | [CX20588](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20588)| layout 3 | 13 (10.9) | — |
 | Conexant | [CX20590](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20590)| 0x100000, 0x100002, 0x100003, layout 3, 12, 13, 14, 28 | 13 (10.9) | — |
-| Conexant | [CX20632](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20632)| layout 28 | 13 (10.9) | — |
+| Conexant | [CX20632](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20632)| layout 23, 28 | 13 (10.9) | — |
 | Conexant | [CX20641](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20641)| layout 11, 13 | 13 (10.9) | — |
 | Conexant | [CX20642](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20642)| layout 11, 13 | 13 (10.9) | — |
 | Conexant | [CX20722](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20722)| layout 3 | 16 (10.12) | — |
@@ -70,7 +70,7 @@
 | Realtek | [ALC288](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC288)| layout 3, 13, 23 | 13 (10.9) | — |
 | Realtek | [ALC289](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC289)| layout 23 | 13 (10.9) | — |
 | Realtek | [ALC290/ALC3241](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC290)| layout 3, 4, 28 | 13 (10.9) | — |
-| Realtek | [ALC292](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC292)| layout 12, 18,  28, 55 | 13 (10.9) | — |
+| Realtek | [ALC292](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC292)| layout 12, 18, 28, 32, 55 | 13 (10.9) | — |
 | Realtek | [ALC293](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC293)| layout 11, 28, 29 | 13 (10.9) | — |
 | Realtek | [ALC294](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC294)| layout 11, 12, 13, 21 | 13 (10.9) | — |
 | Realtek | [ALC295](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC295)| layout 1, 3, 13, 14, 15, 21, 28, 77 | 13 (10.9) | — |
@@ -93,7 +93,7 @@
 | Realtek | [ALC892](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC892)| 0x100302, layout 1, 2, 3, 4, 5, 7, 12, 15, 16, 17, 18, 28, 31, 90, 92, 97, 99 | 13 (10.9) | — |
 | Realtek | [ALC898/ALC899](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC898)| 0x100003, layout 1, 2, 3, 5, 7, 11, 13, 28, 65, 66, 98, 99, 101 | 13 (10.9) | — |
 | Realtek | [ALC1150](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC1150)| 0x100001, layout 1, 2, 3, 5, 7, 11 | 12 (10.8) | — |
-| Realtek | [ALC1220](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC1220)| 0x100003, layout 1, 2, 3, 5, 7, 11, 13, 15, 16, 27, 28, 29, 34 | 15 (10.11) | — |
+| Realtek | [ALC1220](https://github.com/vit9696/AppleALC/tree/master/Resources/ALC1220)| 0x100003, layout 1, 2, 3, 5, 7, 11, 13, 15, 16, 21, 27, 28, 29, 34 | 15 (10.11) | — |
 | Realtek | [ALCS1200A](https://github.com/vit9696/AppleALC/tree/master/Resources/ALCS1200A)| layout 1, 2, 3 | 12 (10.8) | — |
 | Realtek | [ALCS1220A](https://github.com/vit9696/AppleALC/tree/master/Resources/ALCS1220A)| layout 1, 2, 3, 5, 7, 11, 20, 21 | 15 (10.11) | — |
 | SigmaTel | [STAC9200](https://github.com/vit9696/AppleALC/tree/master/Resources/STAC9200)| 0x102201, layout 11 | 12 (10.8) | — |
