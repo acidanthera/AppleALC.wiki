@@ -97,6 +97,7 @@
 | Realtek | [ALCS1200A](https://github.com/vit9696/AppleALC/tree/master/Resources/ALCS1200A)| layout 1, 2, 3 | 12 (10.8) | — |
 | Realtek | [ALCS1220A](https://github.com/vit9696/AppleALC/tree/master/Resources/ALCS1220A)| layout 1, 2, 3, 5, 7, 11, 20, 21 | 15 (10.11) | — |
 | SigmaTel | [STAC9200](https://github.com/vit9696/AppleALC/tree/master/Resources/STAC9200)| 0x102201, layout 11 | 12 (10.8) | — |
+| SigmaTel | [STAC9872AK]https://github.com/acidanthera/AppleALC/tree/master/Resources/STAC9872AK| 0x100201, layout 12 | 12 (10.8) | — |
 | VIA | [VT1705](https://github.com/vit9696/AppleALC/tree/master/Resources/VT1705)| 0x100000, layout 21 | 13 (10.9) | — |
 | VIA | [VT1802](https://github.com/vit9696/AppleALC/tree/master/Resources/VT1802)| 0x100000, layout 3, 33, 65 | 13 (10.9) | — |
 | VIA | [VT2020/VT2021](https://github.com/vit9696/AppleALC/tree/master/Resources/VT2020_2021)| 0x100100, layout 5, 7, 9 | 13 (10.9) | — |
