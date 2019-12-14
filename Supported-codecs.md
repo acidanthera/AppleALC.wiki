@@ -11,7 +11,7 @@
 | CirrusLogic | [CS4213](https://github.com/vit9696/AppleALC/tree/master/Resources/CS4213)| 0x100100 layout 28 | 13 (10.9) | — |
 | Conexant | [CX8050](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8050)| layout 3, 13 | 16 (10.12) | — |
 | Conexant | [CX8070/CX11880](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8070)| layout 15 | 13 (10.9) | — |
-| Conexant | [CX8150](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8150)| layout 21 | 13 (10.9) | — |
+| Conexant | [CX8150](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8150)| layout 21, 22 | 13 (10.9) | — |
 | Conexant | [CX8200](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8200)| layout 3, 15, 21, 23 | 16 (10.12) | — |
 | Conexant | [CX8400](https://github.com/vit9696/AppleALC/tree/master/Resources/CX8400)| layout 12 | 13 (10.9) | — |
 | Conexant | [CX20561](https://github.com/vit9696/AppleALC/tree/master/Resources/CX20561)| 0x100000, layout 11 | 13 (10.9) | — |
