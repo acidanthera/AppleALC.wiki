@@ -8,7 +8,8 @@ Follow an easy-to-use [guide](https://github.com/vit9696/AppleALC/wiki/Adding-co
 **Note**: It is necessary to set value `layout-id` in `Devices-Properties` or boot arguments.  
 HDEF device locations `PciRoot`, [gfxutil](https://github.com/acidanthera/gfxutil) may be used: `gfxutil -f HDEF`  
 Do not use renaming HDAS to HDEF, B0D3 to HDAU, etc.  
-Disable Clover's `FixHDA`, `AddHDMI` and `UseIntelHDMI`, set `Devices` → `Audio` → `Inject` = `NO` (Necessarily type `string`!)  
+Disable Clover's:  
+`FixHDA`, `AddHDMI` and `UseIntelHDMI`, set `Devices` → `Audio` → `Inject` = `NO` (Necessarily type `string`!)  
 Properties `hda-gfx` for a digital audio of video cards are injected automatically.
   
 #### How to control AppleALC
