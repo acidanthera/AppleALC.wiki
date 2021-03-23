@@ -117,13 +117,13 @@
 | Intel  | [200 Series Mobile](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 16 (10.12) | — |
 | Intel  | [200 Series](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 16 (10.12) | — |
 | Intel  | [300 Series](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 16 (10.12) | — |
-| Nvidia  | [GK208](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
-| Nvidia  | [GM200](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
-| Nvidia  | [GM204](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
-| Nvidia  | [GM206](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
-| Nvidia  | [GP102](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
-| Nvidia  | [GP104](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
-| Nvidia  | [GP106](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
-| Nvidia  | [GP107](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
-| Nvidia  | [GP108](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
-| Nvidia  | [GTX860M](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13) | — |
+| Nvidia  | [GK208](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13) | — |
+| Nvidia  | [GM200](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13) | 17 (10.13) |
+| Nvidia  | [GM204](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13) | 17 (10.13) |
+| Nvidia  | [GM206](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13) | 17 (10.13) |
+| Nvidia  | [GP102](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13) | 17 (10.13) |
+| Nvidia  | [GP104](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13) | 17 (10.13) |
+| Nvidia  | [GP106](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13) | 17 (10.13) |
+| Nvidia  | [GP107](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13) | 17 (10.13) |
+| Nvidia  | [GP108](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13) | 17 (10.13) |
+| Nvidia  | [GM107](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13) | 17 (10.13) |
