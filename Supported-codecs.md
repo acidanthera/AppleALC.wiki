@@ -118,6 +118,7 @@
 | Intel  | [200 Series](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 16 (10.12) | — |
 | Intel  | [300 Series](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 16 (10.12) | — |
 | Nvidia  | [GK208](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | — |
+| Nvidia  | [GM107](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | 17 (10.13.6) |
 | Nvidia  | [GM200](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | 17 (10.13.6) |
 | Nvidia  | [GM204](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | 17 (10.13.6) |
 | Nvidia  | [GM206](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | 17 (10.13.6) |
@@ -126,4 +127,3 @@
 | Nvidia  | [GP106](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | 17 (10.13.6) |
 | Nvidia  | [GP107](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | 17 (10.13.6) |
 | Nvidia  | [GP108](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | 17 (10.13.6) |
-| Nvidia  | [GM107](https://github.com/vit9696/AppleALC/blob/master/Resources/Controllers.plist)| | 17 (10.13.4) | 17 (10.13.6) |
