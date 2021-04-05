@@ -1,4 +1,4 @@
-#### Currently supported codecs 2021-03-25
+#### Currently supported codecs 2021-04-05
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
 | AnalogDevices | [AD1984](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1984)|  0x100400, layout 11| 13 (10.9) | — | 
@@ -14,7 +14,7 @@
 | Realtek | [ALC225/ALC3253](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC225)|  layout 28, 30, 33, 90| 13 (10.9) | — | 
 | Realtek | [ALC230](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC230)|  layout 13, 20| 13 (10.9) | — | 
 | Realtek | [ALC233/ALC3236](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC233)|  0x100003, layout 3, 4, 5, 13, 21, 27, 28, 29, 32, 33| 13 (10.9) | — | 
-| Realtek | [ALC235](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC235)|  layout 3, 11, 12, 14, 15, 16, 17, 21, 22, 24, 28, 35, 37, 99| 13 (10.9) | — | 
+| Realtek | [ALC235](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC235)|  layout 3, 11, 12, 14, 15, 16, 17, 18, 21, 22, 24, 28, 35, 37, 99| 13 (10.9) | — | 
 | Realtek | [ALC236](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC236)|  0x100001, 0x100002, layout 3, 11, 12, 13, 14, 15, 16, 18, 54, 99| 13 (10.9) | — | 
 | Realtek | [ALC245](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC245)|  layout 11, 12, 13| 13 (10.9) | — | 
 | Realtek | [ALC255/ALC3234](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC255)|  layout 3, 11, 13, 15, 17, 18, 20, 21, 27, 28, 29, 30, 31, 66, 71, 86, 99, 100| 13 (10.9) | — | 
@@ -36,7 +36,7 @@
 | Realtek | [ALC286](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC286)|  0x100002, 0x100003, layout 3, 11| 13 (10.9) | — | 
 | Realtek | [ALC287](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC287)|  layout 11| 13 (10.9) | — | 
 | Realtek | [ALC288](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC288)|  layout 3, 13, 23| 13 (10.9) | — | 
-| Realtek | [ALC289](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC289)|  layout 11, 23, 99| 13 (10.9) | — | 
+| Realtek | [ALC289](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC289)|  layout 11, 15, 23, 87, 99| 13 (10.9) | — | 
 | Realtek | [ALC290/ALC3241](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC290)|  layout 3, 4, 10, 15, 28| 13 (10.9) | — | 
 | Realtek | [ALC292](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC292)|  layout 12, 15, 18, 28, 32, 55| 13 (10.9) | — | 
 | Realtek | [ALC293](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC293)|  layout 11, 28, 29| 13 (10.9) | — | 
@@ -59,7 +59,7 @@
 | Realtek | [ALC889](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC889)|  0x100004, layout 1, 2, 3, 11, 12| 13 (10.9) | — | 
 | Realtek | [ALC891/ALC867](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC891)|  0x100002, layout 11, 13| 12 (10.8) | — | 
 | Realtek | [ALC892](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC892)|  0x100302, layout 1, 2, 3, 4, 5, 7, 12, 15, 16, 17, 18, 20, 22, 28, 31, 90, 92, 97, 99, 100| 13 (10.9) | — | 
-| Realtek | [ALC897](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC897)|  0x100402, layout 66| 13 (10.9) | — | 
+| Realtek | [ALC897](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC897)|  0x100402, layout 66, 69| 13 (10.9) | — | 
 | Realtek | [ALC898/ALC899](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC898)|  0x100003, layout 1, 2, 3, 5, 7, 11, 13, 65, 66, 98, 99, 101| 13 (10.9) | — | 
 | Realtek | [ALCS1200A](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALCS1200A)|  0x100001, layout 1, 2, 3, 11, 49, 50, 51| 12 (10.8) | — | 
 | Realtek | [ALCS1220A](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALCS1220A)|  layout 1, 2, 3, 5, 7, 11, 20, 21| 12 (10.8) | — | 
@@ -101,7 +101,7 @@
 | IDT | [IDT92HD90BXX](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD90BXX)|  layout 3, 12| 13 (10.9) | — | 
 | IDT | [IDT92HD91BXX](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD91BXX)|  0x100102, 0x100303, layout 3, 12, 13, 33, 84| 13 (10.9) | — | 
 | IDT | [IDT92HD93BXX](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD93BXX)|  0x100203, layout 12| 13 (10.9) | — | 
-| IDT | [IDT92HD95](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD95)|  layout 11, 12| 13 (10.9) | — | 
+| IDT | [IDT92HD95](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD95)|  layout 11, 12, 14| 13 (10.9) | — | 
 | IDT | [IDT92HD99BXX](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD99BXX)|  layout 3| 13 (10.9) | — | 
 | SigmaTel | [STAC9200](https://github.com/acidanthera/AppleALC/tree/master/Resources/STAC9200)|  0x102201, layout 11| 12 (10.8) | — | 
 | SigmaTel | [STAC9872AK](https://github.com/acidanthera/AppleALC/tree/master/Resources/STAC9872AK)|  0x100201, layout 12| 12 (10.8) | — | 
@@ -142,4 +142,6 @@
 | Intel | [400 Series PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x06C8| 19 (10.15) |  —  | 
 | Intel | [400 Series PCH-LP HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x02C8| 19 (10.15) |  —  | 
 | Intel | [500 Series(0xF0C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xF0C8| 19 (10.15) |  —  | 
+| Intel | [500 Series(0x43C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x43C8| 19 (10.15) |  —  | 
 | Intel | [Icelake Smart Sound Technology Audio Controller](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x34C8| 19 (10.15) |  —  | 
+| Intel | [100 Series (0xA170) Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA170| 15 (10.11) |  —  | 
