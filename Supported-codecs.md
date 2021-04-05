@@ -133,6 +133,7 @@
 | Intel | [Z97 HDEF controller](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x8CA0| 13 (10.9) | 13 (10.9) | 
 | Intel | [X99 HDEF controller 0x8D20](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x8D20| 13 (10.9) |  —  | 
 | Intel | [X99 HDEF controller 0x8D21](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x8D21| 13 (10.9) |  —  | 
+| Intel | [100 Series (0xA170) Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA170| 15 (10.11) |  —  | 
 | Intel | [WhiskeyLake Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x9DC8| 16 (10.12) |  —  | 
 | Intel | [200 Series Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA171| 16 (10.12) |  —  | 
 | Intel | [200 Series PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA2F0| 16 (10.12) |  —  | 
@@ -141,7 +142,6 @@
 | Intel | [400 Series(0xA3F0) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA3F0| 19 (10.15) |  —  | 
 | Intel | [400 Series PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x06C8| 19 (10.15) |  —  | 
 | Intel | [400 Series PCH-LP HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x02C8| 19 (10.15) |  —  | 
+| Intel | [Icelake Smart Sound Technology Audio Controller](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x34C8| 19 (10.15) |  —  | 
 | Intel | [500 Series(0xF0C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xF0C8| 19 (10.15) |  —  | 
 | Intel | [500 Series(0x43C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x43C8| 19 (10.15) |  —  | 
-| Intel | [Icelake Smart Sound Technology Audio Controller](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x34C8| 19 (10.15) |  —  | 
-| Intel | [100 Series (0xA170) Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA170| 15 (10.11) |  —  | 
