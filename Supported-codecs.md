@@ -1,4 +1,4 @@
-#### Currently supported codecs 2021-04-08
+#### Currently supported codecs 2021-04-09
 *This table is generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command).* 
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
