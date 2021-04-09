@@ -54,7 +54,7 @@
 | Realtek | [ALC700](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC700)|  layout 11| 13 (10.9) | — | 
 | Realtek | [ALC882](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC882)|  layout 5, 7| 13 (10.9) | — | 
 | Realtek | [ALC883](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC883)|  0x100002, layout 7| 13 (10.9) | — | 
-| Realtek | [ALC885](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC885)|  0x100101, 0x100103, layout 1, 12, 13, 15, 48, 53, 62, 63, 64, 65, 70, 74| 13 (10.9) | — | 
+| Realtek | [ALC885](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC885)|  0x100101, 0x100103, layout 1, 12, 13, 15, 48, 53, 60, 62, 63, 64, 65, 70, 74| 13 (10.9) | — | 
 | Realtek | [ALC887](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC887)|  0x100202, 0x100302, layout 1, 2, 3, 5, 7, 11, 12, 13, 17, 18, 20, 33, 40, 50, 52, 53, 87, 99| 13 (10.9) | — | 
 | Realtek | [ALC888/ALC1200](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC888)|  0x100001, 0x100101, 0x100202, 0x100302, layout 1, 2, 3, 4, 5, 7, 11, 27, 28, 29| 13 (10.9) | — | 
 | Realtek | [ALC889](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC889)|  0x100004, layout 1, 2, 3, 11, 12| 13 (10.9) | — | 
