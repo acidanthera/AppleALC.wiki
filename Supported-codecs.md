@@ -1,4 +1,4 @@
-#### Currently supported codecs 2021-04-10
+#### Currently supported codecs 2021-04-11
 *This table is generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command).* 
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
@@ -65,7 +65,7 @@
 | Realtek | [ALCS1200A](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALCS1200A)|  0x100001, layout 1, 2, 3, 11, 49, 50, 51| 12 (10.8) | — | 
 | Realtek | [ALCS1220A](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALCS1220A)|  layout 1, 2, 3, 5, 7, 11, 20, 21| 12 (10.8) | — | 
 | Creative | [CA0132](https://github.com/acidanthera/AppleALC/tree/master/Resources/CA0132)|  0x100918, layout 0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 99| 13 (10.9) | — | 
-| CirrusLogic | [CS4206](https://github.com/acidanthera/AppleALC/tree/master/Resources/CS4206)|  0x100103, 0x100301, 0x100302, layout 1, 9, 11, 13, 18, 24, 28, 29, 31, 32, 33, 35, 39, 61, 71, 75, 76, 77, 78, 79, 81, 91, 98, 99|  —  | — | 
+| CirrusLogic | [CS4206](https://github.com/acidanthera/AppleALC/tree/master/Resources/CS4206)|  0x100103, 0x100301, 0x100302, layout 1, 3, 9, 11, 13, 18, 24, 28, 29, 31, 32, 33, 35, 39, 61, 71, 75, 76, 77, 78, 79, 81, 91, 98, 99|  —  | — | 
 | CirrusLogic | [CS4210](https://github.com/acidanthera/AppleALC/tree/master/Resources/CS4210)|  0x100101, layout 13| 13 (10.9) | — | 
 | CirrusLogic | [CS4213](https://github.com/acidanthera/AppleALC/tree/master/Resources/CS4213)|  0x100100, layout 28| 13 (10.9) | — | 
 | Conexant | [CX20561](https://github.com/acidanthera/AppleALC/tree/master/Resources/CX20561)|  0x100000, layout 11| 13 (10.9) | — | 
