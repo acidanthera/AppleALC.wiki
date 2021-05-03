@@ -1,4 +1,4 @@
-#### Currently supported codecs 2021-04-11
+#### Currently supported codecs 2021-05-03
 *This table is generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command).* 
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
@@ -8,7 +8,7 @@
 | AnalogDevices | [AD1988B](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1988B)|  layout 5, 7, 12| 13 (10.9) | — | 
 | AnalogDevices | [AD2000B](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD2000B)|  layout 5, 7| 13 (10.9) | — | 
 | Realtek | [ALC1150](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC1150)|  0x100001, layout 1, 2, 3, 5, 7, 99| 12 (10.8) | — | 
-| Realtek | [ALC1220](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC1220)|  0x100101, 0x100003, layout 1, 2, 3, 5, 7, 11, 13, 15, 16, 21, 27, 28, 29, 30, 34, 99| 12 (10.8) | — | 
+| Realtek | [ALC1220](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC1220)|  0x100101, 0x100003, layout 1, 2, 3, 5, 7, 11, 13, 15, 16, 21, 27, 28, 29, 30, 34, 98, 99, 100| 12 (10.8) | — | 
 | Realtek | [ALC215](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC215)|  0x100002, layout 18| 13 (10.9) | — | 
 | Realtek | [ALC221](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC221)|  0x100003, 0x100103, layout 11, 15, 88| 12 (10.8) | — | 
 | Realtek | [ALC222](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC222)|  0x100001, layout 11| 12 (10.8) | — | 
@@ -65,7 +65,7 @@
 | Realtek | [ALCS1200A](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALCS1200A)|  0x100001, layout 1, 2, 3, 11, 49, 50, 51| 12 (10.8) | — | 
 | Realtek | [ALCS1220A](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALCS1220A)|  layout 1, 2, 3, 5, 7, 11, 20, 21| 12 (10.8) | — | 
 | Creative | [CA0132](https://github.com/acidanthera/AppleALC/tree/master/Resources/CA0132)|  0x100918, layout 0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 99| 13 (10.9) | — | 
-| CirrusLogic | [CS4206](https://github.com/acidanthera/AppleALC/tree/master/Resources/CS4206)|  0x100103, 0x100301, 0x100302, layout 1, 3, 9, 11, 13, 18, 24, 28, 29, 31, 32, 33, 35, 39, 61, 71, 75, 76, 77, 78, 79, 81, 91, 98, 99|  —  | — | 
+| CirrusLogic | [CS4206](https://github.com/acidanthera/AppleALC/tree/master/Resources/CS4206)|  0x100103, 0x100301, 0x100302, layout 1, 3, 9, 11, 13, 18, 24, 28, 29, 31, 32, 33, 35, 39, 61, 71, 75, 76, 77, 78, 79, 81, 84, 91, 98, 99|  —  | — | 
 | CirrusLogic | [CS4210](https://github.com/acidanthera/AppleALC/tree/master/Resources/CS4210)|  0x100101, layout 13| 13 (10.9) | — | 
 | CirrusLogic | [CS4213](https://github.com/acidanthera/AppleALC/tree/master/Resources/CS4213)|  0x100100, layout 28| 13 (10.9) | — | 
 | Conexant | [CX20561](https://github.com/acidanthera/AppleALC/tree/master/Resources/CX20561)|  0x100000, layout 11| 13 (10.9) | — | 
