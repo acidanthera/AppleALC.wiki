@@ -1,5 +1,5 @@
-#### Currently supported codecs 2021-05-03
-*This table is generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command).* 
+*Thеse tables are generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command)* 
+#### Currently supported codecs 2021-06-05
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
 | AnalogDevices | [AD1984](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1984)|  0x100400, layout 11| 13 (10.9) | — | 
@@ -111,38 +111,41 @@
 | VIA | [VT2020_2021](https://github.com/acidanthera/AppleALC/tree/master/Resources/VT2020_2021)|  0x100100, layout 5, 7, 9, 13| 13 (10.9) | — | 
 
 
-| Vendor | Patch for not native | Device | MinKernel | MaxKernel |
-|--------|----------------------|--------|-----------|-----------|
-| NVIDIA | [NVIDIA HDMI for GK208 in 10.13.4+](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0E0F| 17 (10.13) |  —  | 
-| NVIDIA | [NVIDIA HDMI for GM200 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0FB0| 17 (10.13) | 17 (10.13) | 
-| NVIDIA | [NVIDIA HDMI for GP108 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0FB8| 17 (10.13) | 17 (10.13) | 
-| NVIDIA | [NVIDIA HDMI for GP107 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0FB9| 17 (10.13) | 17 (10.13) | 
-| NVIDIA | [NVIDIA HDMI for GM206 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0FBA| 17 (10.13) | 17 (10.13) | 
-| NVIDIA | [NVIDIA HDMI for GM204 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0FBB| 17 (10.13) | 17 (10.13) | 
-| NVIDIA | [NVIDIA HDMI for GM107 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0FBC| 17 (10.13) | 17 (10.13) | 
-| NVIDIA | [NVIDIA HDMI for GP102 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x10EF| 17 (10.13) | 17 (10.13) | 
-| NVIDIA | [NVIDIA HDMI for GP104 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x10F0| 17 (10.13) | 17 (10.13) | 
-| NVIDIA | [NVIDIA HDMI for GP106 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x10F1| 17 (10.13) | 17 (10.13) | 
-| AMD | [AMD R9 290X HDMI](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xAAC8| 15 (10.11) |  —  | 
-| AMD | [AMD R9 Fury HDMI Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xAAE8| 15 (10.11) |  —  | 
-| AMD | [AMD Vega-M HDMI](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xAB08| 15 (10.11) |  —  | 
-| AMDZEN | [AMD Zen Audio Controller 0x1457](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x1457|  —  |  —  | 
-| AMDZEN | [AMD Zen Audio Controller 0x1487](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x1487|  —  |  —  | 
-| AMDZEN | [AMD Zen Audio Controller 0x15E3](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x15E3|  —  |  —  | 
-| Intel | [HD4600 HDMI Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0C0C| 13 (10.9) |  —  | 
-| Intel | [Atom Z36xxx/Z37xxx Audio Controller](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0F04| 13 (10.9) |  —  | 
-| Intel | [Z97 HDEF controller in 10.9](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x8CA0| 13 (10.9) | 13 (10.9) | 
-| Intel | [X99 HDEF controller 0x8D20](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x8D20| 13 (10.9) |  —  | 
-| Intel | [X99 HDEF controller 0x8D21](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x8D21| 13 (10.9) |  —  | 
-| Intel | [100 Series (0xA170) Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA170| 15 (10.11) |  —  | 
-| Intel | [WhiskeyLake Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x9DC8| 16 (10.12) |  —  | 
-| Intel | [200 Series Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA171| 16 (10.12) |  —  | 
-| Intel | [200 Series PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA2F0| 16 (10.12) |  —  | 
-| Intel | [300 Series PCH HD Audio in 10.12 - 10.13](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA348| 16 (10.12) | 17 (10.13) | 
-| Intel | [C620 Series PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA1F0| 19 (10.15) |  —  | 
-| Intel | [400 Series(0xA3F0) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA3F0| 19 (10.15) |  —  | 
-| Intel | [400 Series PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x06C8| 19 (10.15) |  —  | 
-| Intel | [400 Series PCH-LP HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x02C8| 19 (10.15) |  —  | 
-| Intel | [Icelake Smart Sound Technology Audio Controller](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x34C8| 19 (10.15) |  —  | 
-| Intel | [500 Series(0xF0C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xF0C8| 19 (10.15) |  —  | 
-| Intel | [500 Series(0x43C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x43C8| 19 (10.15) |  —  | 
+#### Controllers patches
+| Vendor | Patch for not native | Device | Model | MinKernel | MaxKernel |
+|--------|----------------------|--------|-------|-----------|-----------|
+| NVIDIA | [NVIDIA HDMI for GK208 in 10.13.4+](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0E0F|  —  | 17 (10.13) |  —  | 
+| NVIDIA | [NVIDIA HDMI for GM200 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0FB0|  —  | 17 (10.13) | 17 (10.13) | 
+| NVIDIA | [NVIDIA HDMI for GP108 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0FB8|  —  | 17 (10.13) | 17 (10.13) | 
+| NVIDIA | [NVIDIA HDMI for GP107 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0FB9|  —  | 17 (10.13) | 17 (10.13) | 
+| NVIDIA | [NVIDIA HDMI for GM206 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0FBA|  —  | 17 (10.13) | 17 (10.13) | 
+| NVIDIA | [NVIDIA HDMI for GM204 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0FBB|  —  | 17 (10.13) | 17 (10.13) | 
+| NVIDIA | [NVIDIA HDMI for GM107 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0FBC|  —  | 17 (10.13) | 17 (10.13) | 
+| NVIDIA | [NVIDIA HDMI for GP102 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x10EF|  —  | 17 (10.13) | 17 (10.13) | 
+| NVIDIA | [NVIDIA HDMI for GP104 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x10F0|  —  | 17 (10.13) | 17 (10.13) | 
+| NVIDIA | [NVIDIA HDMI for GP106 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x10F1|  —  | 17 (10.13) | 17 (10.13) | 
+| AMD | [AMD R9 290X HDMI](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xAAC8|  —  | 15 (10.11) |  —  | 
+| AMD | [AMD R9 Fury HDMI Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xAAE8|  —  | 15 (10.11) |  —  | 
+| AMD | [AMD Vega-M HDMI](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xAB08|  —  | 15 (10.11) |  —  | 
+| AMDZEN | [AMD Zen Audio Controller 0x1457](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x1457|  —  |  —  |  —  | 
+| AMDZEN | [AMD Zen Audio Controller 0x1487](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x1487|  —  |  —  |  —  | 
+| AMDZEN | [AMD Zen Audio Controller 0x15E3](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x15E3|  —  |  —  |  —  | 
+| Intel | [HD4600 HDMI Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0C0C|  —  | 13 (10.9) |  —  | 
+| Intel | [Atom Z36xxx/Z37xxx Audio Controller](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0F04|  —  | 13 (10.9) |  —  | 
+| Intel | [Z97 HDEF controller in 10.9](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x8CA0|  —  | 13 (10.9) | 13 (10.9) | 
+| Intel | [X99 HDEF controller 0x8D20](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x8D20|  —  | 13 (10.9) |  —  | 
+| Intel | [X99 HDEF controller 0x8D21](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x8D21|  —  | 13 (10.9) |  —  | 
+| Intel | [100 Series (0xA170) Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA170| Laptop | 15 (10.11) |  —  | 
+| Intel | [WhiskeyLake Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x9DC8| Laptop | 16 (10.12) |  —  | 
+| Intel | [ Intel NUC8 PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x9DC8| Desktop | 16 (10.12) |  —  | 
+| Intel | [200 Series Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA171|  —  | 16 (10.12) |  —  | 
+| Intel | [200 Series PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA2F0|  —  | 16 (10.12) |  —  | 
+| Intel | [300 Series PCH HD Audio in 10.12 - 10.13](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA348|  —  | 16 (10.12) | 17 (10.13) | 
+| Intel | [C620 Series PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA1F0|  —  | 19 (10.15) |  —  | 
+| Intel | [400 Series(0xA3F0) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA3F0|  —  | 19 (10.15) |  —  | 
+| Intel | [400 Series PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x06C8|  —  | 19 (10.15) |  —  | 
+| Intel | [400 Series PCH-LP HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x02C8|  —  | 19 (10.15) |  —  | 
+| Intel | [Icelake Smart Sound Technology Audio Controller](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x34C8|  —  | 19 (10.15) |  —  | 
+| Intel | [500 Series(0xF0C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xF0C8|  —  | 19 (10.15) |  —  | 
+| Intel | [500 Series(0x43C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x43C8|  —  | 19 (10.15) |  —  | 
+| Intel | [400 Series(0xF1C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xF1C8|  —  | 19 (10.15) |  —  | 
