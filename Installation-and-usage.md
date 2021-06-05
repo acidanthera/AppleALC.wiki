@@ -17,6 +17,7 @@ AppleALC accepts different boot arguments to control its behaviour:
 - `-alcoff` — to disable itself;
 - `-alcdbg` — to print the debugging information (if the extension was compiled in debug mode);
 - `-alcbeta` - to enable AppleALC on unsupported systems (usually unreleased or old ones);
+- `alcverbs=1` — to enable `alc-verb` support (also `alc-verbs` device property);
 - `-x` or `-s` will also disable AppleALC.
 - All the [Lilu](https://github.com/vit9696/Lilu) boot arguments affect AppleALC.
 
