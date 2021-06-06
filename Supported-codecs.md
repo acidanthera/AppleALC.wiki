@@ -1,5 +1,5 @@
 *Thеse tables are generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command)* 
-#### Currently supported codecs 2021-06-05
+#### Currently supported codecs 2021-06-06
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
 | AnalogDevices | [AD1984](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1984)|  0x100400, layout 11| 13 (10.9) | — | 
@@ -136,8 +136,7 @@
 | Intel | [X99 HDEF controller 0x8D20](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x8D20|  —  | 13 (10.9) |  —  | 
 | Intel | [X99 HDEF controller 0x8D21](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x8D21|  —  | 13 (10.9) |  —  | 
 | Intel | [100 Series (0xA170) Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA170| Laptop | 15 (10.11) |  —  | 
-| Intel | [WhiskeyLake Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x9DC8| Laptop | 16 (10.12) |  —  | 
-| Intel | [ Intel NUC8 PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x9DC8| Desktop | 16 (10.12) |  —  | 
+| Intel | [WhiskeyLake Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x9DC8|  —  | 16 (10.12) |  —  | 
 | Intel | [200 Series Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA171|  —  | 16 (10.12) |  —  | 
 | Intel | [200 Series PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA2F0|  —  | 16 (10.12) |  —  | 
 | Intel | [300 Series PCH HD Audio in 10.12 - 10.13](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA348|  —  | 16 (10.12) | 17 (10.13) | 
