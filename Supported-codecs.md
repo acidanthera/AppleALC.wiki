@@ -1,5 +1,5 @@
 *Thеse tables are generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command)* 
-#### Currently supported codecs 2021-06-07
+#### Currently supported codecs 2021-07-05
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
 | AnalogDevices | [AD1984](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1984)|  0x100400, layout 11| 13 (10.9) | — | 
@@ -19,7 +19,7 @@
 | Realtek | [ALC236](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC236)|  0x100001, 0x100002, layout 3, 11, 12, 13, 14, 15, 16, 18, 54, 99| 13 (10.9) | — | 
 | Realtek | [ALC245](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC245)|  layout 11, 12, 13| 13 (10.9) | — | 
 | Realtek | [ALC255/ALC3234](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC255)|  layout 3, 11, 13, 15, 17, 18, 20, 21, 27, 28, 29, 30, 31, 66, 71, 82, 86, 96, 99, 100| 13 (10.9) | — | 
-| Realtek | [ALC256/ALC3246](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC256)|  0x100002, layout 5, 11, 13, 14, 16, 17, 19, 21, 22, 23, 28, 56, 57, 66, 67, 69, 76, 77, 88, 97| 13 (10.9) | — | 
+| Realtek | [ALC256/ALC3246](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC256)|  0x100002, layout 5, 11, 13, 14, 16, 17, 19, 21, 22, 23, 28, 56, 57, 66, 67, 69, 70, 76, 77, 88, 97| 13 (10.9) | — | 
 | Realtek | [ALC257](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC257)|  0x100001, layout 11, 18, 86, 99, 100| 13 (10.9) | — | 
 | Realtek | [ALC260](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC260)|  layout 11, 12| 13 (10.9) | — | 
 | Realtek | [ALC262](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC262)|  0x100100, 0x100302, 0x100202, layout 7, 11, 12, 13, 28, 66| 12 (10.8) | — | 
