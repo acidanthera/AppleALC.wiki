@@ -104,7 +104,8 @@
 | IDT | [IDT92HD93BXX](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD93BXX)|  0x100203, layout 12| 13 (10.9) | — | 
 | IDT | [IDT92HD95](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD95)|  layout 11, 12, 14| 13 (10.9) | — | 
 | IDT | [IDT92HD99BXX](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD99BXX)|  layout 3| 13 (10.9) | — | 
-| SigmaTel | [STAC9200](https://github.com/acidanthera/AppleALC/tree/master/Resources/STAC9200)|  0x102201, layout 11| 12 (10.8) | — | 
+| SigmaTel | [STAC9200](https://github.com/acidanthera/AppleALC/tree/master/Resources/STAC9200)|  0x102201, layout 11| 8 (10.4) | — | 
+| SigmaTel | [STAC9205](https://github.com/acidanthera/AppleALC/tree/master/Resources/STAC9205)|  0x100204, layout 11| 8 (10.4) | — | 
 | SigmaTel | [STAC9872AK](https://github.com/acidanthera/AppleALC/tree/master/Resources/STAC9872AK)|  0x100201, layout 12| 12 (10.8) | — | 
 | VIA | [VT1705](https://github.com/acidanthera/AppleALC/tree/master/Resources/VT1705)|  0x100000, layout 21| 13 (10.9) | — | 
 | VIA | [VT1802](https://github.com/acidanthera/AppleALC/tree/master/Resources/VT1802)|  0x100000, layout 3, 33, 65| 13 (10.9) | — | 
