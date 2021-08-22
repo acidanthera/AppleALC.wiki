@@ -1,5 +1,5 @@
 *Thеse tables are generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command)* 
-#### Currently supported codecs 2021-08-12
+#### Currently supported codecs 2021-08-23
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
 | AnalogDevices | [AD1984](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1984)|  0x100400, layout 11| 13 (10.9) | — | 
@@ -109,7 +109,7 @@
 | SigmaTel | [STAC9872AK](https://github.com/acidanthera/AppleALC/tree/master/Resources/STAC9872AK)|  0x100201, layout 12| 12 (10.8) | — | 
 | VIA | [VT1705](https://github.com/acidanthera/AppleALC/tree/master/Resources/VT1705)|  0x100000, layout 21| 13 (10.9) | — | 
 | VIA | [VT1802](https://github.com/acidanthera/AppleALC/tree/master/Resources/VT1802)|  0x100000, layout 3, 33, 65| 13 (10.9) | — | 
-| VIA | [VT2020_2021](https://github.com/acidanthera/AppleALC/tree/master/Resources/VT2020_2021)|  0x100100, layout 5, 7, 9, 13| 13 (10.9) | — | 
+| VIA | [VT2020/VT2021](https://github.com/acidanthera/AppleALC/tree/master/Resources/VT2020_2021)|  0x100100, layout 5, 7, 9, 13| 13 (10.9) | — | 
 
 
 #### Controllers patches
