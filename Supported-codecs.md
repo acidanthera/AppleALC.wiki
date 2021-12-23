@@ -152,4 +152,4 @@
 | Intel | [500 Series(0xF0C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xF0C8|  —  | 19 (10.15) |  —  | 
 | Intel | [500 Series(0x43C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x43C8|  —  | 19 (10.15) |  —  | 
 | Intel | [400 Series(0xF1C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xF1C8|  —  | 19 (10.15) |  —  | 
-| Intel | [600 Series(0x7AD0) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x7AD0|  —  | 19 (10.15) |  —  | 
+| Intel | [600 Series(0x7AD0) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist#L1305) | 0x7AD0|  —  | 19 (10.15) |  —  | 
