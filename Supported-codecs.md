@@ -1,7 +1,7 @@
 *Thеse tables are generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command)* 
-#### Currently supported codecs 2021-12-23
-| Vendor | Info | Revisions and layouts | MinKernel | MaxKernel |
-|--------|------|-----------------------|-----------|-----------|
+#### Currently supported codecs 2021-12-25 v1.6.8
+| Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
+|--------|-------|-----------------------|-----------|-----------|
 | AnalogDevices | [AD1984](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1984/Info.plist)|  0x100400, layout 11| 13 (10.9) | — | 
 | AnalogDevices | [AD1984A](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1984A/Info.plist)|  0x100400, layout 11, 13, 44| 13 (10.9) | — | 
 | AnalogDevices | [AD1988A](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1988A/Info.plist)|  layout 12| 13 (10.9) | — | 
