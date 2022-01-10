@@ -1,5 +1,5 @@
 *Thеse tables are generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command)* 
-#### Currently supported codecs 2021-12-25 v1.6.8
+#### Currently supported codecs 2022-01-10 v1.6.8
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
 | AnalogDevices | [AD1984](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1984/Info.plist)|  0x100400, layout 11| 13 (10.9) | — | 
@@ -24,7 +24,7 @@
 | Realtek | [ALC260](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC260/Info.plist)|  layout 11, 12| 13 (10.9) | — | 
 | Realtek | [ALC262](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC262/Info.plist)|  0x100100, 0x100302, 0x100202, layout 7, 11, 12, 13, 28, 66| 12 (10.8) | — | 
 | Realtek | [ALC268](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC268/Info.plist)|  layout 3| 13 (10.9) | — | 
-| Realtek | [ALC269/ALC271X](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC269/Info.plist)|  0x100203, 0x100004, 0x100202, 0x100100, layout 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 27, 28, 29, 30, 32, 33, 35, 40, 44, 45, 47, 55, 58, 66, 69, 76, 77, 88, 91, 93, 99, 100, 127, 128, 188| 12 (10.8) | — | 
+| Realtek | [ALC269/ALC271X](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC269/Info.plist)|  0x100203, 0x100004, 0x100202, 0x100100, layout 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 27, 28, 29, 30, 32, 33, 34, 35, 40, 44, 45, 47, 55, 58, 66, 69, 76, 77, 88, 91, 93, 99, 100, 127, 128, 188| 12 (10.8) | — | 
 | Realtek | [ALC270](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC270/Info.plist)|  0x100100, layout 3, 4, 21, 27, 28| 13 (10.9) | — | 
 | Realtek | [ALC272](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC272/Info.plist)|  0x100001, 0x100002, layout 3, 12, 18, 21| 13 (10.9) | — | 
 | Realtek | [ALC274](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC274/Info.plist)|  0x100004, layout 21, 28, 35| 13 (10.9) | — | 
@@ -61,10 +61,10 @@
 | Realtek | [ALC889](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC889/Info.plist)|  0x100004, layout 1, 2, 3, 11, 12| 13 (10.9) | — | 
 | Realtek | [ALC891/ALC867](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC891/Info.plist)|  0x100002, layout 11, 13| 12 (10.8) | — | 
 | Realtek | [ALC892](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC892/Info.plist)|  0x100302, layout 1, 2, 3, 4, 5, 7, 12, 15, 16, 17, 18, 20, 22, 23, 28, 31, 32, 90, 92, 97, 99, 100| 13 (10.9) | — | 
-| Realtek | [ALC897](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC897/Info.plist)|  0x100402, layout 12, 23, 66, 69| 13 (10.9) | — | 
+| Realtek | [ALC897](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC897/Info.plist)|  0x100402, layout 11, 12, 23, 66, 69| 13 (10.9) | — | 
 | Realtek | [ALC898/ALC899](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC898/Info.plist)|  0x100003, layout 1, 2, 3, 5, 7, 11, 13, 65, 66, 98, 99, 101| 13 (10.9) | — | 
 | Realtek | [ALCS1200A](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALCS1200A/Info.plist)|  0x100001, layout 1, 2, 3, 7, 11, 49, 50, 51, 69| 12 (10.8) | — | 
-| Realtek | [ALCS1220A](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALCS1220A/Info.plist)|  layout 1, 2, 3, 5, 7, 11, 20, 21| 12 (10.8) | — | 
+| Realtek | [ALCS1220A](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALCS1220A/Info.plist)|  0x100101, layout 1, 2, 3, 5, 7, 8, 11, 20, 21| 12 (10.8) | — | 
 | Creative | [CA0132](https://github.com/acidanthera/AppleALC/tree/master/Resources/CA0132/Info.plist)|  0x100918, layout 0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 99| 13 (10.9) | — | 
 | CirrusLogic | [CS4206](https://github.com/acidanthera/AppleALC/tree/master/Resources/CS4206/Info.plist)|  0x100103, 0x100301, 0x100302, layout 1, 3, 9, 11, 13, 18, 24, 28, 29, 31, 32, 33, 35, 39, 61, 71, 75, 76, 77, 78, 79, 81, 84, 91, 98, 99|  —  | — | 
 | CirrusLogic | [CS4210](https://github.com/acidanthera/AppleALC/tree/master/Resources/CS4210/Info.plist)|  0x100101, layout 13| 13 (10.9) | — | 
@@ -140,7 +140,7 @@
 | Intel | [100 Series (0xA170) Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA170| Laptop | 15 (10.11) |  —  | 
 | Intel | [WhiskeyLake Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x9DC8| Laptop | 16 (10.12) |  —  | 
 | Intel | [Intel NUC8 PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x9DC8| Desktop | 16 (10.12) |  —  | 
-| Intel | [200 Series Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA171| Laptop | 16 (10.12) |  —  | 
+| Intel | [200 Series (0xA171) Mobile PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA171| Laptop | 15 (10.11) |  —  | 
 | Intel | [Intel NUC8i7HVK 200 Series PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA171| Desktop | 16 (10.12) |  —  | 
 | Intel | [200 Series PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA2F0|  —  | 16 (10.12) |  —  | 
 | Intel | [300 Series PCH HD Audio in 10.12 - 10.13](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA348|  —  | 16 (10.12) | 17 (10.13) | 
