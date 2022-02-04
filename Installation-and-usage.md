@@ -22,7 +22,9 @@ AppleALC accepts different boot arguments to control its behaviour:
 - All the [Lilu](https://github.com/vit9696/Lilu) boot arguments affect AppleALC.
 
 #### How to extract the debug log
-After booting with `-alcdbg -liludbg` run the following commands in Terminal and save the output.
+The easiest way to dump the debug log is to boot with `-alcdbg -liludbg liludump=60`. This causes Lilu and AppleALC logs to be dumped to `/var/log/Lilu_VERSION_KERN_MAJOR.KERN_MINOR.txt` 60 seconds after kernel start. (The number of seconds specified should be longer than the actual macOS boot time.)
+
+The following older methods exist for extracting the logs using `-alcdbg -liludbg` without `liludump`, though these may miss messages or may fail completely:
 
 _10.12 and newer_:  
 `log show --predicate 'process == "kernel" AND (eventMessage CONTAINS "AppleALC" OR eventMessage CONTAINS "Lilu")' --style syslog --source`  
