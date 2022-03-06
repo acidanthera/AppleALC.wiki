@@ -56,7 +56,7 @@ The script will dump the processing caps values in macOS, in a similar format to
 
 #### Now What?
 
-Now you can see which processing caps are different. You may find say 10 or 11 values which a different. At this point a bit of guesswork and common sense is required, in order to figure out which values are important - typically you will only need to change 1 or 2 values to get sound, so you will need to experiment to find which ones matter.
+Now you can see which processing caps are different. You may find say 10 or 11 values which are different. At this point a bit of guesswork and common sense is required, in order to figure out which values are important - typically you will only need to change 1 or 2 values to get sound, so you will need to experiment to find which ones matter.
 
 Say that node 0x20, processing cap 0x37 is 0x0101 with sound, and 0x0100 without sound. Then to set the required value, you need to do:
 
