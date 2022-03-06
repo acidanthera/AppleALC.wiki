@@ -1,4 +1,4 @@
-Normal `ConfigData` in AppleALC sets [pin configs](./Adding-codec-support). But some cards on some systems also require vendor specific processing caps values to be set. The Resources script [`dump_coeff.sh`](../blob/master/Tools/dump_coeff.sh) helps to identify these additional values.
+Normal `ConfigData` in AppleALC sets [pin configs](./Adding-codec-support). But some cards on some systems also require vendor specific processing caps values to be set as well. The Resources script [`dump_coeff.sh`](../blob/master/Tools/dump_coeff.sh) helps to identify these additional values.
 
 #### The Problem
 
