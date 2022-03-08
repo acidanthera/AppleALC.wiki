@@ -122,7 +122,7 @@ If you do fix the sound after Realtek Windows driver (and you have identified th
 
 On Linux (using `hda-verb` instead of `alc-verb`) the second two versions work, but not the first version (i.e. `hda-verb` only accepts Linux syntax verbs).
 
-> Using `alc-verb` from AppleALC version 1.6.9 onwards, [all three versions work correctly](https://github.com/acidanthera/AppleALC/pull/762). Using `alc-verb` from AppleALC before version 1.6.9, [only the first version works correctly](https://github.com/acidanthera/bugtracker/issues/1644).
+> `alc-verb` prior to AppleALC 1.6.9 had slightly borked syntax when using 4 digit data with 1 digit verbs, so either use AppleALC 1.6.9 upwards (recommended) or for earlier versions modify commands sent to `alc-verb` as [noted here](https://github.com/acidanthera/bugtracker/issues/1644).
 
 #### Credits
 
