@@ -48,6 +48,8 @@ Use the `dump-coeff.sh` script from this repo.
  - `node-id`: The same node id value seen in the Linux codec dump.
  - `count`: This should be the `ncoeff` value seen in the Linux codec dump.
 
+`alc-verb` (available in AppleALC releases) must be installed on your path, and must also be enabled in `config.plist` (either write a non-zero value to the `alc-verb` property in DeviceProperties for your card, or add `alcverbs=1` to `boot-args`).
+
 The script will dump the processing caps values in macOS, in a similar format to the Linux codec dump: should be suitable for `diff`, after extracting just the relevant lines from the Linux codec dump.
 
 #### Windows Parameter Dump
