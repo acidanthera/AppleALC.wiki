@@ -126,5 +126,6 @@ On Linux (using `hda-verb` instead of `alc-verb`) the second two versions work, 
 
 #### Credits
 
- - Thanks to [hla63](https://github.com/hla63) for discovering Windows dump info
- - Thanks to [narcyzzo](https://github.com/narcyzzo) for research leading to `dump_coeff.sh` script
+ - [hla63](https://github.com/hla63) for Windows dump info
+ - [narcyzzo](https://github.com/narcyzzo) for research leading to `dump_coeff.sh` script
+ - [mikebeaton](https://github.com/mikebeaton) for writing `dump_coeff.sh` script and instructions
