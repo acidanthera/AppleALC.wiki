@@ -1,5 +1,5 @@
 *Thеse tables are generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command)* 
-#### Currently supported codecs 2022-03-10 v1.7.1
+#### Currently supported codecs 2022-04-18 v1.7.1
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
 | AnalogDevices | [AD1984](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1984/Info.plist)|  0x100400, layout 11| 13 (10.9) | — | 
@@ -15,7 +15,7 @@
 | Realtek | [ALC225/ALC3253](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC225/Info.plist)|  layout 28, 30, 33, 90| 13 (10.9) | — | 
 | Realtek | [ALC230](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC230/Info.plist)|  layout 13, 20| 13 (10.9) | — | 
 | Realtek | [ALC233/ALC3236](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC233/Info.plist)|  0x100003, layout 3, 4, 5, 13, 21, 27, 28, 29, 32, 33| 13 (10.9) | — | 
-| Realtek | [ALC235](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC235/Info.plist)|  layout 3, 8, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 24, 28, 29, 35, 37, 99| 13 (10.9) | — | 
+| Realtek | [ALC235](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC235/Info.plist)|  layout 3, 8, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 24, 28, 29, 35, 37, 72, 88, 99| 13 (10.9) | — | 
 | Realtek | [ALC236](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC236/Info.plist)|  0x100001, 0x100002, layout 3, 11, 12, 13, 14, 15, 16, 17, 18, 23, 36, 54, 99| 13 (10.9) | — | 
 | Realtek | [ALC245](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC245/Info.plist)|  layout 11, 12, 13| 13 (10.9) | — | 
 | Realtek | [ALC255/ALC3234](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC255/Info.plist)|  layout 3, 11, 12, 13, 15, 17, 18, 20, 21, 27, 28, 29, 30, 31, 66, 71, 82, 86, 96, 99, 100| 13 (10.9) | — | 
@@ -39,7 +39,7 @@
 | Realtek | [ALC288](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC288/Info.plist)|  layout 3, 13, 23| 13 (10.9) | — | 
 | Realtek | [ALC289](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC289/Info.plist)|  layout 11, 15, 23, 87, 93, 99| 13 (10.9) | — | 
 | Realtek | [ALC290/ALC3241](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC290/Info.plist)|  layout 3, 4, 10, 15, 28| 13 (10.9) | — | 
-| Realtek | [ALC292](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC292/Info.plist)|  layout 12, 15, 18, 28, 32, 55| 13 (10.9) | — | 
+| Realtek | [ALC292](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC292/Info.plist)|  layout 12, 15, 18, 28, 32, 55, 59| 13 (10.9) | — | 
 | Realtek | [ALC293](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC293/Info.plist)|  layout 11, 28, 29, 30| 13 (10.9) | — | 
 | Realtek | [ALC294](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC294/Info.plist)|  layout 11, 12, 13, 21, 22, 28, 44, 66, 99| 13 (10.9) | — | 
 | Realtek | [ALC295](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC295/Info.plist)|  layout 1, 3, 13, 14, 15, 21, 22, 23, 24, 28, 77| 13 (10.9) | — | 
@@ -116,6 +116,7 @@
 #### Controllers patches
 | Vendor | Patch for not native | Device | Model | MinKernel | MaxKernel |
 |--------|----------------------|--------|-------|-----------|-----------|
+| NVIDIA | [NVIDIA HDMI for GK107 in 10.13.4+](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0E1B|  —  | 17 (10.13) |  —  | 
 | NVIDIA | [NVIDIA HDMI for GK208 in 10.13.4+](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0E0F|  —  | 17 (10.13) |  —  | 
 | NVIDIA | [NVIDIA HDMI for GM200 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0FB0|  —  | 17 (10.13) | 17 (10.13) | 
 | NVIDIA | [NVIDIA HDMI for GP108 in 10.13.4 - 10.13.6](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x0FB8|  —  | 17 (10.13) | 17 (10.13) | 
