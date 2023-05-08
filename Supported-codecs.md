@@ -1,5 +1,5 @@
 *Thеse tables are generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command)* 
-#### Currently supported codecs 2023-04-03 v1.8.1
+#### Currently supported codecs 2023-05-08 v1.8.2
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
 | AnalogDevices | [AD1984](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1984/Info.plist)|  0x100400, layout 11| 13 (10.9) | — | 
@@ -8,7 +8,7 @@
 | AnalogDevices | [AD1988B](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1988B/Info.plist)|  layout 5, 7, 12| 13 (10.9) | — | 
 | AnalogDevices | [AD2000B](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD2000B/Info.plist)|  layout 5, 7| 13 (10.9) | — | 
 | Realtek | [ALC1150](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC1150/Info.plist)|  0x100001, layout 1, 2, 3, 5, 7, 99| 12 (10.8) | — | 
-| Realtek | [ALC1220](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC1220/Info.plist)|  0x100101, 0x100003, layout 1, 2, 3, 5, 7, 11, 13, 15, 16, 17, 20, 21, 25, 27, 28, 29, 30, 34, 35, 98, 99, 100| 12 (10.8) | — | 
+| Realtek | [ALC1220](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC1220/Info.plist)|  0x100101, 0x100003, layout 1, 2, 3, 5, 7, 11, 13, 15, 16, 17, 18, 20, 21, 25, 27, 28, 29, 30, 34, 35, 98, 99, 100| 12 (10.8) | — | 
 | Realtek | [ALC215](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC215/Info.plist)|  0x100002, layout 18| 13 (10.9) | — | 
 | Realtek | [ALC221](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC221/Info.plist)|  0x100003, 0x100103, layout 11, 15, 88| 12 (10.8) | — | 
 | Realtek | [ALC222](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC222/Info.plist)|  0x100001, layout 11, 12| 12 (10.8) | — | 
