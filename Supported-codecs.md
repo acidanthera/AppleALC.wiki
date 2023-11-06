@@ -1,5 +1,5 @@
 *Thеse tables are generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command)* 
-#### Currently supported codecs 2023-10-03 v1.8.6
+#### Currently supported codecs 2023-11-06 v1.8.7
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
 | AnalogDevices | [AD1884](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1884/Info.plist)|  layout 11| 9 (10.5) | — | 
@@ -97,7 +97,7 @@
 | IDT | [IDT92HD75B2X5](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD75B2X5/Info.plist)|  layout 3| 13 (10.9) | — | 
 | IDT | [IDT92HD75B3X5](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD75B3X5/Info.plist)|  layout 3| 13 (10.9) | — | 
 | IDT | [IDT92HD81B1C5](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD81B1C5/Info.plist)|  layout 3, 11| 13 (10.9) | — | 
-| IDT | [IDT92HD81B1X5](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD81B1X5/Info.plist)|  layout 3, 11, 12, 20, 21, 28| 13 (10.9) | — | 
+| IDT | [IDT92HD81B1X5](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD81B1X5/Info.plist)|  layout 3, 11, 12, 20, 21, 28, 76| 13 (10.9) | — | 
 | IDT | [IDT92HD87B1](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD87B1/Info.plist)|  layout 3| 13 (10.9) | — | 
 | IDT | [IDT92HD87B1/3](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD87B1_3/Info.plist)|  0x100205, layout 12, 13| 13 (10.9) | — | 
 | IDT | [IDT92HD87B2/4](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD87B2_4/Info.plist)|  layout 13| 13 (10.9) | — | 
