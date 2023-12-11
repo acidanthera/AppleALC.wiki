@@ -1,5 +1,5 @@
 *Thеse tables are generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command)* 
-#### Currently supported codecs 2023-11-06 v1.8.7
+#### Currently supported codecs 2023-12-11 v1.8.8
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
 | AnalogDevices | [AD1884](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1884/Info.plist)|  layout 11| 9 (10.5) | — | 
