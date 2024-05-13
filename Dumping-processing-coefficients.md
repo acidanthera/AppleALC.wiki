@@ -12,7 +12,7 @@ b) You have sound in a clean boot of macOS and Linux, but after using Realtek so
 
 #### The Solution
 
-Often, this is because certain processing capabilities on a vendor-specific node are not set (issue a.) or else are set but then actively cleared again (on sutdown) by Realtek sound drivers for Windows (issue b.).
+Often, this is because certain processing capabilities on a vendor-specific node are not set (issue a.) or else are set but then actively cleared again (on shutdown) by Realtek sound drivers for Windows (issue b.).
 
 The trick is to be able to compare the processing caps values between working sound and non-working sound.
 
