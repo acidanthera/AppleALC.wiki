@@ -1,5 +1,5 @@
 *Thеse tables are generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command)* 
-#### Currently supported codecs 2025-03-04 v1.9.4
+#### Currently supported codecs 2025-07-11 v1.9.5
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
 | AnalogDevices | [AD1884](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1884/Info.plist)|  layout 11| 9 (10.5) | — | 
@@ -20,7 +20,7 @@
 | Realtek | [ALC236](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC236/Info.plist)|  0x100001, 0x100002, layout 3, 11, 12, 13, 14, 15, 16, 17, 18, 19, 23, 36, 54, 55, 68, 69, 99| 13 (10.9) | — | 
 | Realtek | [ALC245](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC245/Info.plist)|  layout 11, 12, 13| 13 (10.9) | — | 
 | Realtek | [ALC255/ALC3234](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC255/Info.plist)|  layout 3, 11, 12, 13, 15, 17, 18, 20, 21, 22, 23, 27, 28, 29, 30, 31, 37, 66, 69, 71, 80, 82, 86, 96, 99, 100, 255| 13 (10.9) | — | 
-| Realtek | [ALC256/ALC3246](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC256/Info.plist)|  0x100002, layout 5, 11, 12, 13, 14, 16, 17, 19, 20, 21, 22, 23, 24, 28, 33, 38, 48, 49, 56, 57, 66, 67, 68, 69, 70, 76, 77, 88, 95, 97, 99| 13 (10.9) | — | 
+| Realtek | [ALC256/ALC3246](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC256/Info.plist)|  0x100002, layout 5, 11, 12, 13, 14, 16, 17, 19, 20, 21, 22, 23, 24, 28, 33, 38, 48, 49, 56, 57, 66, 67, 68, 69, 70, 76, 77, 88, 95, 97, 99, 100| 13 (10.9) | — | 
 | Realtek | [ALC257](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC257/Info.plist)|  0x100001, layout 11, 18, 86, 96, 97, 99, 100, 101| 13 (10.9) | — | 
 | Realtek | [ALC260](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC260/Info.plist)|  layout 11, 12| 13 (10.9) | — | 
 | Realtek | [ALC262](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC262/Info.plist)|  0x100100, 0x100302, 0x100202, layout 7, 11, 12, 13, 14, 28, 66| 12 (10.8) | — | 
@@ -110,7 +110,7 @@
 | SigmaTel | [STAC9205](https://github.com/acidanthera/AppleALC/tree/master/Resources/STAC9205/Info.plist)|  0x100204, layout 11| 8 (10.4) | — | 
 | SigmaTel | [STAC9872AK](https://github.com/acidanthera/AppleALC/tree/master/Resources/STAC9872AK/Info.plist)|  0x100201, layout 12| 12 (10.8) | — | 
 | VIA | [VT1705](https://github.com/acidanthera/AppleALC/tree/master/Resources/VT1705/Info.plist)|  0x100000, layout 21| 13 (10.9) | — | 
-| VIA | [VT1802](https://github.com/acidanthera/AppleALC/tree/master/Resources/VT1802/Info.plist)|  0x100000, layout 3, 33, 65| 13 (10.9) | — | 
+| VIA | [VT1802](https://github.com/acidanthera/AppleALC/tree/master/Resources/VT1802/Info.plist)|  0x100000, layout 3, 33, 35, 65| 13 (10.9) | — | 
 | VIA | [VT2020/VT2021](https://github.com/acidanthera/AppleALC/tree/master/Resources/VT2020_2021/Info.plist)|  0x100100, layout 5, 7, 9, 13| 13 (10.9) | — | 
 
 
@@ -152,8 +152,10 @@
 | Intel | [400 Series(0xF1C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xF1C8|  —  | 19 (10.15) |  —  | 
 | Intel | [400 Series PCH-LP HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x02C8|  —  | 19 (10.15) |  —  | 
 | Intel | [Icelake Smart Sound Technology Audio Controller](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x34C8|  —  | 19 (10.15) |  —  | 
+| Intel | [Tigerlake Smart Sound Technology Audio Controller](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xA0C8|  —  | 19 (10.15) |  —  | 
 | Intel | [500 Series(0xF0C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0xF0C8|  —  | 19 (10.15) |  —  | 
 | Intel | [500 Series(0x43C8) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x43C8|  —  | 17 (10.13) |  —  | 
 | Intel | [600 Series(0x7AD0) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x7AD0|  —  | 19 (10.15) |  —  | 
 | Intel | [Alder Lake PCH-P High Definition Audio Controller (0x51C8) ](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x51C8|  —  | 19 (10.15) |  —  | 
 | Intel | [700 Series(0x7A50) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x7A50|  —  | 17 (10.13) |  —  | 
+| Intel | [800 Series(0x7F50) PCH HD Audio](https://github.com/acidanthera/AppleALC/blob/master/Resources/Controllers.plist) | 0x7F50|  —  | 17 (10.13) |  —  | 
