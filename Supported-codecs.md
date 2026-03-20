@@ -1,5 +1,5 @@
 *Thеse tables are generated using [wiki_table.command](https://github.com/acidanthera/AppleALC/blob/master/Tools/wiki_table.command)* 
-#### Currently supported codecs 2025-11-06 v1.9.6
+#### Currently supported codecs 2026-03-20 v1.9.7
 | Vendor | Codec | Revisions and layouts | MinKernel | MaxKernel |
 |--------|-------|-----------------------|-----------|-----------|
 | AnalogDevices | [AD1884](https://github.com/acidanthera/AppleALC/tree/master/Resources/AD1884/Info.plist)|  layout 11| 9 (10.5) | — | 
@@ -61,9 +61,9 @@
 | Realtek | [ALC888/ALC1200](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC888/Info.plist)|  0x100001, 0x100101, 0x100202, 0x100302, layout 1, 2, 3, 4, 5, 7, 11, 27, 28, 29| 13 (10.9) | — | 
 | Realtek | [ALC889](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC889/Info.plist)|  0x100004, layout 1, 2, 3, 11, 12| 13 (10.9) | — | 
 | Realtek | [ALC891/ALC867](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC891/Info.plist)|  0x100002, layout 11, 13| 12 (10.8) | — | 
-| Realtek | [ALC892](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC892/Info.plist)|  0x100302, layout 1, 2, 3, 4, 5, 7, 11, 12, 15, 16, 17, 18, 20, 21, 22, 23, 28, 31, 32, 66, 90, 92, 97, 99, 100| 13 (10.9) | — | 
-| Realtek | [ALC897](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC897/Info.plist)|  0x100402, 0x100500, layout 11, 12, 13, 21, 22, 23, 66, 69, 77, 98, 99| 13 (10.9) | — | 
-| Realtek | [ALC898/ALC899](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC898/Info.plist)|  0x100003, layout 1, 2, 3, 5, 7, 11, 13, 65, 66, 98, 99, 101| 13 (10.9) | — | 
+| Realtek | [ALC892](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC892/Info.plist)|  0x100302, layout 1, 2, 3, 4, 5, 7, 11, 12, 15, 16, 17, 18, 20, 21, 22, 23, 28, 31, 32, 66, 90, 92, 97, 99, 100| 12 (10.8) | — | 
+| Realtek | [ALC897](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC897/Info.plist)|  0x100402, 0x100500, layout 11, 12, 13, 21, 22, 23, 31, 66, 69, 77, 98, 99| 13 (10.9) | — | 
+| Realtek | [ALC898/ALC899](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALC898/Info.plist)|  0x100003, layout 1, 2, 3, 5, 7, 11, 13, 64, 65, 66, 98, 99, 101| 13 (10.9) | — | 
 | Realtek | [ALCS1200A](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALCS1200A/Info.plist)|  0x100001, layout 1, 2, 3, 7, 11, 12, 23, 31, 49, 50, 51, 52, 69| 12 (10.8) | — | 
 | Realtek | [ALCS1220A](https://github.com/acidanthera/AppleALC/tree/master/Resources/ALCS1220A/Info.plist)|  0x100101, 0x100003, layout 1, 2, 3, 5, 7, 8, 11, 13, 15, 20, 21, 89, 99| 12 (10.8) | — | 
 | Creative | [CA0132](https://github.com/acidanthera/AppleALC/tree/master/Resources/CA0132/Info.plist)|  0x100918, layout 0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 99| 13 (10.9) | — | 
@@ -98,8 +98,8 @@
 | IDT | [IDT92HD75B3X5](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD75B3X5/Info.plist)|  layout 3| 13 (10.9) | — | 
 | IDT | [IDT92HD81B1C5](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD81B1C5/Info.plist)|  layout 3, 11| 13 (10.9) | — | 
 | IDT | [IDT92HD81B1X5](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD81B1X5/Info.plist)|  layout 3, 11, 12, 20, 21, 28, 76| 13 (10.9) | — | 
-| IDT | [IDT92HD87B1](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD87B1/Info.plist)|  layout 3| 13 (10.9) | — | 
 | IDT | [IDT92HD87B1/3](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD87B1_3/Info.plist)|  0x100205, layout 12, 13| 13 (10.9) | — | 
+| IDT | [IDT92HD87B1](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD87B1/Info.plist)|  layout 3| 13 (10.9) | — | 
 | IDT | [IDT92HD87B2/4](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD87B2_4/Info.plist)|  layout 13| 13 (10.9) | — | 
 | IDT | [IDT92HD90BXX](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD90BXX/Info.plist)|  layout 3, 12| 13 (10.9) | — | 
 | IDT | [IDT92HD91BXX](https://github.com/acidanthera/AppleALC/tree/master/Resources/IDT92HD91BXX/Info.plist)|  0x100102, 0x100303, layout 3, 12, 13, 33, 84| 13 (10.9) | — | 
